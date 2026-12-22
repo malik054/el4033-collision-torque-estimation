@@ -3,7 +3,12 @@
 
 EL4033 Robotics — Institut Teknologi Bandung  
 Academic Year 2026/2027  
-Group: [Group Number]
+Group Member : 
+13223065 - Bryan R. Ryanto Purba
+13223047 - Fahim Muhammad Kanigoro
+13223091 - Deven Zie M. S.
+13223055 - Tita Athalia Cahyadewi
+13223037 - Abdurrahman Malik
 
 ## Overview
 
