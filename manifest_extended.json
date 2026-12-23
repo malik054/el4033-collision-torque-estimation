@@ -1,0 +1,802 @@
+{
+  "train": [
+    [
+      6000,
+      {
+        "mass_scale": 0.8564961452454646,
+        "noise_scale": 4.0,
+        "mass2_scale": 0.9468135013970294,
+        "damping_scale": 0.7491529323339083
+      }
+    ],
+    [
+      6001,
+      {
+        "mass_scale": 1.1027559577713557,
+        "noise_scale": 4.0,
+        "torque_range": [
+          0.25,
+          1.0
+        ]
+      }
+    ],
+    [
+      6002,
+      {
+        "mass_scale": 0.9078234458460831,
+        "noise_scale": 1.0,
+        "torque_range": [
+          2.8,
+          4.5
+        ]
+      }
+    ],
+    [
+      6003,
+      {
+        "mass_scale": 0.8399990747844308,
+        "noise_scale": 2.0,
+        "mass2_scale": 1.0602108394532905,
+        "damping_scale": 0.8606973822951589,
+        "duration_range": [
+          0.012,
+          0.035
+        ]
+      }
+    ],
+    [
+      6004,
+      {
+        "mass_scale": 0.9620343787993755,
+        "noise_scale": 4.0,
+        "shape": "sine"
+      }
+    ],
+    [
+      6005,
+      {
+        "mass_scale": 1.090293336735667,
+        "noise_scale": 1.0,
+        "joint_mode": "joint1"
+      }
+    ],
+    [
+      6006,
+      {
+        "mass_scale": 1.1542557241243219,
+        "noise_scale": 2.0,
+        "mass2_scale": 1.0008619665504415,
+        "damping_scale": 1.333425785715163,
+        "joint_mode": "joint2"
+      }
+    ],
+    [
+      6007,
+      {
+        "mass_scale": 0.9185219386046718,
+        "noise_scale": 4.0
+      }
+    ],
+    [
+      6008,
+      {
+        "mass_scale": 1.1774642229244392,
+        "noise_scale": 2.0,
+        "torque_range": [
+          0.25,
+          1.0
+        ]
+      }
+    ],
+    [
+      6009,
+      {
+        "mass_scale": 1.0638249559060655,
+        "noise_scale": 4.0,
+        "mass2_scale": 0.8515177497904866,
+        "damping_scale": 1.0997819426511048,
+        "torque_range": [
+          2.8,
+          4.5
+        ]
+      }
+    ],
+    [
+      6010,
+      {
+        "mass_scale": 0.8128873921086105,
+        "noise_scale": 2.0,
+        "duration_range": [
+          0.012,
+          0.035
+        ]
+      }
+    ],
+    [
+      6011,
+      {
+        "mass_scale": 0.8357963290580346,
+        "noise_scale": 2.0,
+        "shape": "sine"
+      }
+    ],
+    [
+      6012,
+      {
+        "mass_scale": 0.9932067953102577,
+        "noise_scale": 2.0,
+        "mass2_scale": 0.9935740835978933,
+        "damping_scale": 1.1907380252074502,
+        "joint_mode": "joint1"
+      }
+    ],
+    [
+      6013,
+      {
+        "mass_scale": 0.8967563531028048,
+        "noise_scale": 4.0,
+        "joint_mode": "joint2"
+      }
+    ],
+    [
+      6014,
+      {
+        "mass_scale": 0.9413388337396187,
+        "noise_scale": 1.0
+      }
+    ],
+    [
+      6015,
+      {
+        "mass_scale": 0.9323175431974234,
+        "noise_scale": 2.0,
+        "mass2_scale": 0.9579988043308727,
+        "damping_scale": 1.0768375813657343,
+        "torque_range": [
+          0.25,
+          1.0
+        ]
+      }
+    ],
+    [
+      6016,
+      {
+        "mass_scale": 1.1870702313910715,
+        "noise_scale": 2.0,
+        "torque_range": [
+          2.8,
+          4.5
+        ]
+      }
+    ],
+    [
+      6017,
+      {
+        "mass_scale": 0.871200120560348,
+        "noise_scale": 4.0,
+        "duration_range": [
+          0.012,
+          0.035
+        ]
+      }
+    ],
+    [
+      6018,
+      {
+        "mass_scale": 0.9835950605352287,
+        "noise_scale": 4.0,
+        "mass2_scale": 0.9412224678460898,
+        "damping_scale": 1.2956168245212223,
+        "shape": "sine"
+      }
+    ],
+    [
+      6019,
+      {
+        "mass_scale": 0.9411648879809047,
+        "noise_scale": 2.0,
+        "joint_mode": "joint1"
+      }
+    ],
+    [
+      6020,
+      {
+        "mass_scale": 0.8569048166194765,
+        "noise_scale": 2.0,
+        "joint_mode": "joint2"
+      }
+    ],
+    [
+      6021,
+      {
+        "mass_scale": 1.1728757904063865,
+        "noise_scale": 1.0,
+        "mass2_scale": 1.1834783820187535,
+        "damping_scale": 1.2322848399754893
+      }
+    ],
+    [
+      6022,
+      {
+        "mass_scale": 1.0820044174489276,
+        "noise_scale": 1.0,
+        "torque_range": [
+          0.25,
+          1.0
+        ]
+      }
+    ],
+    [
+      6023,
+      {
+        "mass_scale": 1.0319031555012168,
+        "noise_scale": 2.0,
+        "torque_range": [
+          2.8,
+          4.5
+        ]
+      }
+    ],
+    [
+      6024,
+      {
+        "mass_scale": 0.9475671791920681,
+        "noise_scale": 1.0,
+        "mass2_scale": 1.099151145381216,
+        "damping_scale": 1.1971160012746163,
+        "duration_range": [
+          0.012,
+          0.035
+        ]
+      }
+    ],
+    [
+      6025,
+      {
+        "mass_scale": 1.0065851145955154,
+        "noise_scale": 1.0,
+        "shape": "sine"
+      }
+    ],
+    [
+      6026,
+      {
+        "mass_scale": 1.12881989017789,
+        "noise_scale": 4.0,
+        "joint_mode": "joint1"
+      }
+    ],
+    [
+      6027,
+      {
+        "mass_scale": 1.0404522909332543,
+        "noise_scale": 4.0,
+        "mass2_scale": 1.0204663810480052,
+        "damping_scale": 0.9249414823883231,
+        "joint_mode": "joint2"
+      }
+    ],
+    [
+      6028,
+      {
+        "mass_scale": 1.032097588762242,
+        "noise_scale": 4.0
+      }
+    ],
+    [
+      6029,
+      {
+        "mass_scale": 1.0280698606508822,
+        "noise_scale": 4.0,
+        "torque_range": [
+          0.25,
+          1.0
+        ]
+      }
+    ],
+    [
+      6030,
+      {
+        "mass_scale": 1.0206107561921964,
+        "noise_scale": 1.0,
+        "mass2_scale": 1.0908982394742215,
+        "damping_scale": 0.9084904694043168,
+        "torque_range": [
+          2.8,
+          4.5
+        ]
+      }
+    ],
+    [
+      6031,
+      {
+        "mass_scale": 0.8571420741817757,
+        "noise_scale": 2.0,
+        "duration_range": [
+          0.012,
+          0.035
+        ]
+      }
+    ],
+    [
+      6032,
+      {
+        "mass_scale": 0.9940894772753139,
+        "noise_scale": 2.0,
+        "shape": "sine"
+      }
+    ],
+    [
+      6033,
+      {
+        "mass_scale": 1.125980013079854,
+        "noise_scale": 1.0,
+        "mass2_scale": 0.852265217452674,
+        "damping_scale": 0.9019447508657962,
+        "joint_mode": "joint1"
+      }
+    ],
+    [
+      6034,
+      {
+        "mass_scale": 1.1466278889119956,
+        "noise_scale": 2.0,
+        "joint_mode": "joint2"
+      }
+    ],
+    [
+      6035,
+      {
+        "mass_scale": 1.1259583635764716,
+        "noise_scale": 2.0
+      }
+    ],
+    [
+      6036,
+      {
+        "mass_scale": 1.1090410155129908,
+        "noise_scale": 1.0,
+        "mass2_scale": 1.0894087540016428,
+        "damping_scale": 1.113070538093543,
+        "torque_range": [
+          0.25,
+          1.0
+        ]
+      }
+    ],
+    [
+      6037,
+      {
+        "mass_scale": 0.8441332570384601,
+        "noise_scale": 2.0,
+        "torque_range": [
+          2.8,
+          4.5
+        ]
+      }
+    ],
+    [
+      6038,
+      {
+        "mass_scale": 0.8492934530672789,
+        "noise_scale": 4.0,
+        "duration_range": [
+          0.012,
+          0.035
+        ]
+      }
+    ],
+    [
+      6039,
+      {
+        "mass_scale": 1.1380319250023483,
+        "noise_scale": 2.0,
+        "mass2_scale": 0.8965081345516119,
+        "damping_scale": 1.1454097636565854,
+        "shape": "sine"
+      }
+    ],
+    [
+      6040,
+      {
+        "mass_scale": 1.0852908738929574,
+        "noise_scale": 1.0,
+        "joint_mode": "joint1"
+      }
+    ],
+    [
+      6041,
+      {
+        "mass_scale": 0.9637224188101796,
+        "noise_scale": 4.0,
+        "joint_mode": "joint2"
+      }
+    ],
+    [
+      6042,
+      {
+        "mass_scale": 0.9676888921168266,
+        "noise_scale": 4.0,
+        "mass2_scale": 0.8432537466462393,
+        "damping_scale": 0.72473112836311
+      }
+    ],
+    [
+      6043,
+      {
+        "mass_scale": 0.8438964851286075,
+        "noise_scale": 1.0,
+        "torque_range": [
+          0.25,
+          1.0
+        ]
+      }
+    ],
+    [
+      6044,
+      {
+        "mass_scale": 1.110572728828584,
+        "noise_scale": 1.0,
+        "torque_range": [
+          2.8,
+          4.5
+        ]
+      }
+    ],
+    [
+      6045,
+      {
+        "mass_scale": 1.127981670627667,
+        "noise_scale": 4.0,
+        "mass2_scale": 1.19034449670501,
+        "damping_scale": 1.2093220517921546,
+        "duration_range": [
+          0.012,
+          0.035
+        ]
+      }
+    ],
+    [
+      6046,
+      {
+        "mass_scale": 0.9014826299337149,
+        "noise_scale": 1.0,
+        "shape": "sine"
+      }
+    ],
+    [
+      6047,
+      {
+        "mass_scale": 0.9047067465255757,
+        "noise_scale": 1.0,
+        "joint_mode": "joint1"
+      }
+    ],
+    [
+      6048,
+      {
+        "mass_scale": 1.124218640790739,
+        "noise_scale": 1.0,
+        "mass2_scale": 1.0084355424599636,
+        "damping_scale": 1.2441956979484154,
+        "joint_mode": "joint2"
+      }
+    ],
+    [
+      6049,
+      {
+        "mass_scale": 1.0029278347902664,
+        "noise_scale": 4.0
+      }
+    ],
+    [
+      6050,
+      {
+        "mass_scale": 0.913027881500876,
+        "noise_scale": 1.0,
+        "torque_range": [
+          0.25,
+          1.0
+        ]
+      }
+    ],
+    [
+      6051,
+      {
+        "mass_scale": 1.133925787699697,
+        "noise_scale": 2.0,
+        "mass2_scale": 1.0949128083889303,
+        "damping_scale": 1.0349525379383782,
+        "torque_range": [
+          2.8,
+          4.5
+        ]
+      }
+    ],
+    [
+      6052,
+      {
+        "mass_scale": 0.8649781444007321,
+        "noise_scale": 1.0,
+        "duration_range": [
+          0.012,
+          0.035
+        ]
+      }
+    ],
+    [
+      6053,
+      {
+        "mass_scale": 0.8290960905734998,
+        "noise_scale": 1.0,
+        "shape": "sine"
+      }
+    ],
+    [
+      6054,
+      {
+        "mass_scale": 1.0295643607059417,
+        "noise_scale": 2.0,
+        "mass2_scale": 1.0505323373578177,
+        "damping_scale": 0.9237884476097261,
+        "joint_mode": "joint1"
+      }
+    ],
+    [
+      6055,
+      {
+        "mass_scale": 1.141143978069591,
+        "noise_scale": 1.0,
+        "joint_mode": "joint2"
+      }
+    ]
+  ],
+  "validation": [
+    [
+      7000,
+      {
+        "mass_scale": 1.0832710756388406,
+        "noise_scale": 2.0,
+        "mass2_scale": 1.1451644770915956,
+        "damping_scale": 1.0489032349355256
+      }
+    ],
+    [
+      7001,
+      {
+        "mass_scale": 1.1805185978164885,
+        "noise_scale": 1.0,
+        "torque_range": [
+          0.25,
+          1.0
+        ]
+      }
+    ],
+    [
+      7002,
+      {
+        "mass_scale": 0.8640616642072171,
+        "noise_scale": 2.0,
+        "torque_range": [
+          2.8,
+          4.5
+        ]
+      }
+    ],
+    [
+      7003,
+      {
+        "mass_scale": 1.1358993569876106,
+        "noise_scale": 4.0,
+        "mass2_scale": 1.1435857407738743,
+        "damping_scale": 0.9387497910041993,
+        "duration_range": [
+          0.012,
+          0.035
+        ]
+      }
+    ],
+    [
+      7004,
+      {
+        "mass_scale": 0.8591571173375111,
+        "noise_scale": 4.0,
+        "shape": "sine"
+      }
+    ],
+    [
+      7005,
+      {
+        "mass_scale": 1.0891162385878872,
+        "noise_scale": 1.0,
+        "joint_mode": "joint1"
+      }
+    ],
+    [
+      7006,
+      {
+        "mass_scale": 0.9345047149282464,
+        "noise_scale": 2.0,
+        "mass2_scale": 0.9482227285422912,
+        "damping_scale": 1.1630924029277245,
+        "joint_mode": "joint2"
+      }
+    ],
+    [
+      7007,
+      {
+        "mass_scale": 1.0341122613508122,
+        "noise_scale": 4.0
+      }
+    ],
+    [
+      7008,
+      {
+        "mass_scale": 1.070509021997839,
+        "noise_scale": 1.0,
+        "torque_range": [
+          0.25,
+          1.0
+        ]
+      }
+    ],
+    [
+      7009,
+      {
+        "mass_scale": 1.1926604250010837,
+        "noise_scale": 1.0,
+        "mass2_scale": 1.0737225828299788,
+        "damping_scale": 1.0282296323266809,
+        "torque_range": [
+          2.8,
+          4.5
+        ]
+      }
+    ],
+    [
+      7010,
+      {
+        "mass_scale": 1.1836875556170363,
+        "noise_scale": 1.0,
+        "duration_range": [
+          0.012,
+          0.035
+        ]
+      }
+    ],
+    [
+      7011,
+      {
+        "mass_scale": 0.9118182443645514,
+        "noise_scale": 2.0,
+        "shape": "sine"
+      }
+    ],
+    [
+      7012,
+      {
+        "mass_scale": 1.0473086408453587,
+        "noise_scale": 1.0,
+        "mass2_scale": 1.1460438088121008,
+        "damping_scale": 0.8462053867686489,
+        "joint_mode": "joint1"
+      }
+    ],
+    [
+      7013,
+      {
+        "mass_scale": 0.8086431632283534,
+        "noise_scale": 2.0,
+        "joint_mode": "joint2"
+      }
+    ]
+  ],
+  "calibration_seeds": [
+    8000,
+    8001,
+    8002,
+    8003,
+    8004,
+    8005,
+    8006,
+    8007,
+    8008,
+    8009,
+    8010,
+    8011,
+    8012,
+    8013,
+    8014,
+    8015,
+    8016,
+    8017,
+    8018,
+    8019,
+    8020,
+    8021,
+    8022,
+    8023,
+    8024,
+    8025,
+    8026,
+    8027,
+    8028,
+    8029
+  ],
+  "dev_seeds": [
+    9000,
+    9001,
+    9002,
+    9003
+  ],
+  "test_seeds": [
+    11000,
+    11001,
+    11002,
+    11003,
+    11004,
+    11005,
+    11006,
+    11007
+  ],
+  "scenarios": {
+    "nominal": {},
+    "mass_minus15": {
+      "mass_scale": 0.85
+    },
+    "mass_plus15": {
+      "mass_scale": 1.15
+    },
+    "noise3": {
+      "noise_scale": 3.0
+    },
+    "weak": {
+      "torque_range": [
+        0.2,
+        0.8
+      ]
+    },
+    "strong": {
+      "torque_range": [
+        3.0,
+        5.0
+      ]
+    },
+    "short": {
+      "duration_range": [
+        0.01,
+        0.025
+      ]
+    },
+    "half_sine": {
+      "shape": "sine"
+    },
+    "joint1_only": {
+      "joint_mode": "joint1"
+    },
+    "joint2_only": {
+      "joint_mode": "joint2"
+    },
+    "combined_light": {
+      "mass_scale": 0.85,
+      "noise_scale": 3.0
+    },
+    "combined_heavy": {
+      "mass_scale": 1.15,
+      "noise_scale": 3.0
+    },
+    "asymmetric_friction": {
+      "mass_scale": 1.1,
+      "mass2_scale": 0.85,
+      "damping_scale": 1.5
+    },
+    "unseen_mass25": {
+      "mass_scale": 1.25
+    }
+  },
+  "model_seeds": [
+    11,
+    22,
+    33
+  ]
+}

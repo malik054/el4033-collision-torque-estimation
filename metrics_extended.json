@@ -1,0 +1,3581 @@
+{
+  "gain": 40,
+  "selected": "V3 ensemble",
+  "development_accuracy": {
+    "GMO": 1.0732549700516354,
+    "GMO+MLP V2": 0.3777555052112732,
+    "V3 seed 11": 0.31102201488041553,
+    "V3 seed 22": 0.3856458032819918,
+    "V3 seed 33": 0.3532413210686615,
+    "V3 ensemble": 0.30887020642615093
+  },
+  "calibration_block_fpr_target": 0.05,
+  "settings": {
+    "GMO": {
+      "persistence": 12,
+      "threshold": 1.1218252335205035,
+      "dev_recall": 0.6130952380952381,
+      "dev_cost": 0.4370418154761904,
+      "dev_clean_alarm_pct": 20.054821428571426,
+      "calibration_block_pct": 4.666666666666667
+    },
+    "GMO+MLP V2": {
+      "persistence": 5,
+      "threshold": 0.17449975623144098,
+      "dev_recall": 1.0,
+      "dev_cost": 0.006266517857142857,
+      "dev_clean_alarm_pct": 2.5066071428571424,
+      "calibration_block_pct": 4.666666666666667
+    },
+    "V3 seed 11": {
+      "persistence": 1,
+      "threshold": 0.17092845926126665,
+      "dev_recall": 0.9880952380952381,
+      "dev_cost": 0.013913690476190434,
+      "dev_clean_alarm_pct": 0.8035714285714286,
+      "calibration_block_pct": 4.666666666666667
+    },
+    "V3 seed 22": {
+      "persistence": 8,
+      "threshold": 0.1328762976346578,
+      "dev_recall": 0.9821428571428571,
+      "dev_cost": 0.02017678571428576,
+      "dev_clean_alarm_pct": 0.9278571428571428,
+      "calibration_block_pct": 4.666666666666667
+    },
+    "V3 seed 33": {
+      "persistence": 3,
+      "threshold": 0.1568687063626486,
+      "dev_recall": 1.0,
+      "dev_cost": 0.002316964285714286,
+      "dev_clean_alarm_pct": 0.9267857142857141,
+      "calibration_block_pct": 4.666666666666667
+    },
+    "V3 ensemble": {
+      "persistence": 1,
+      "threshold": 0.12245712483889115,
+      "dev_recall": 0.9940476190476191,
+      "dev_cost": 0.009238095238095217,
+      "dev_clean_alarm_pct": 1.3142857142857143,
+      "calibration_block_pct": 4.666666666666667
+    }
+  },
+  "tuning": {
+    "GMO": [
+      {
+        "persistence": 1,
+        "threshold": 2.508415167396616,
+        "dev_recall": 0.5357142857142857,
+        "dev_cost": 0.500696875,
+        "dev_clean_alarm_pct": 14.564464285714285,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 3,
+        "threshold": 1.741727496612653,
+        "dev_recall": 0.5773809523809523,
+        "dev_cost": 0.46848601190476197,
+        "dev_clean_alarm_pct": 18.346785714285716,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 5,
+        "threshold": 1.4533180676669246,
+        "dev_recall": 0.5833333333333334,
+        "dev_cost": 0.46630773809523807,
+        "dev_clean_alarm_pct": 19.856428571428573,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 8,
+        "threshold": 1.2268901167886637,
+        "dev_recall": 0.6011904761904762,
+        "dev_cost": 0.4502309523809524,
+        "dev_clean_alarm_pct": 20.56857142857143,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 12,
+        "threshold": 1.1218252335205035,
+        "dev_recall": 0.6130952380952381,
+        "dev_cost": 0.4370418154761904,
+        "dev_clean_alarm_pct": 20.054821428571426,
+        "calibration_block_pct": 4.666666666666667
+      }
+    ],
+    "GMO+MLP V2": [
+      {
+        "persistence": 1,
+        "threshold": 0.2535043221140927,
+        "dev_recall": 0.9880952380952381,
+        "dev_cost": 0.012977083333333292,
+        "dev_clean_alarm_pct": 0.4289285714285715,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 3,
+        "threshold": 0.2068098443066152,
+        "dev_recall": 0.9940476190476191,
+        "dev_cost": 0.008511309523809503,
+        "dev_clean_alarm_pct": 1.0235714285714286,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 5,
+        "threshold": 0.17449975623144098,
+        "dev_recall": 1.0,
+        "dev_cost": 0.006266517857142857,
+        "dev_clean_alarm_pct": 2.5066071428571424,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 8,
+        "threshold": 0.15883462136602167,
+        "dev_recall": 1.0,
+        "dev_cost": 0.008401785714285714,
+        "dev_clean_alarm_pct": 3.360714285714286,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 12,
+        "threshold": 0.15534523722235694,
+        "dev_recall": 0.9821428571428571,
+        "dev_cost": 0.026374553571428618,
+        "dev_clean_alarm_pct": 3.406964285714286,
+        "calibration_block_pct": 4.666666666666667
+      }
+    ],
+    "V3 seed 11": [
+      {
+        "persistence": 1,
+        "threshold": 0.17092845926126665,
+        "dev_recall": 0.9880952380952381,
+        "dev_cost": 0.013913690476190434,
+        "dev_clean_alarm_pct": 0.8035714285714286,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 3,
+        "threshold": 0.13363671549366338,
+        "dev_recall": 0.9821428571428571,
+        "dev_cost": 0.020087946428571476,
+        "dev_clean_alarm_pct": 0.8923214285714286,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 5,
+        "threshold": 0.11690898334127864,
+        "dev_recall": 0.9880952380952381,
+        "dev_cost": 0.014381101190476149,
+        "dev_clean_alarm_pct": 0.9905357142857143,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 8,
+        "threshold": 0.11020264672448157,
+        "dev_recall": 0.9821428571428571,
+        "dev_cost": 0.020234375000000047,
+        "dev_clean_alarm_pct": 0.950892857142857,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 12,
+        "threshold": 0.10477418327333513,
+        "dev_recall": 0.9702380952380952,
+        "dev_cost": 0.0320779761904762,
+        "dev_clean_alarm_pct": 0.9264285714285715,
+        "calibration_block_pct": 4.666666666666667
+      }
+    ],
+    "V3 seed 22": [
+      {
+        "persistence": 1,
+        "threshold": 0.19240126857854356,
+        "dev_recall": 0.9761904761904762,
+        "dev_cost": 0.025588541666666693,
+        "dev_clean_alarm_pct": 0.7116071428571429,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 3,
+        "threshold": 0.17101027757435117,
+        "dev_recall": 0.9761904761904762,
+        "dev_cost": 0.025401488095238123,
+        "dev_clean_alarm_pct": 0.6367857142857144,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 5,
+        "threshold": 0.16171580270313465,
+        "dev_recall": 0.9702380952380952,
+        "dev_cost": 0.031337797619047626,
+        "dev_clean_alarm_pct": 0.6303571428571428,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 8,
+        "threshold": 0.1328762976346578,
+        "dev_recall": 0.9821428571428571,
+        "dev_cost": 0.02017678571428576,
+        "dev_clean_alarm_pct": 0.9278571428571428,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 12,
+        "threshold": 0.12485484835947312,
+        "dev_recall": 0.9642857142857143,
+        "dev_cost": 0.03816696428571427,
+        "dev_clean_alarm_pct": 0.9810714285714285,
+        "calibration_block_pct": 4.666666666666667
+      }
+    ],
+    "V3 seed 33": [
+      {
+        "persistence": 1,
+        "threshold": 0.2028010449994364,
+        "dev_recall": 0.9940476190476191,
+        "dev_cost": 0.007999255952380931,
+        "dev_clean_alarm_pct": 0.8187499999999999,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 3,
+        "threshold": 0.1568687063626486,
+        "dev_recall": 1.0,
+        "dev_cost": 0.002316964285714286,
+        "dev_clean_alarm_pct": 0.9267857142857141,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 5,
+        "threshold": 0.13717044141367382,
+        "dev_recall": 1.0,
+        "dev_cost": 0.0027723214285714287,
+        "dev_clean_alarm_pct": 1.1089285714285715,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 8,
+        "threshold": 0.11821801000677107,
+        "dev_recall": 0.9940476190476191,
+        "dev_cost": 0.009461755952380932,
+        "dev_clean_alarm_pct": 1.40375,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 12,
+        "threshold": 0.10675229941061426,
+        "dev_recall": 0.9702380952380952,
+        "dev_cost": 0.0337779761904762,
+        "dev_clean_alarm_pct": 1.6064285714285713,
+        "calibration_block_pct": 4.666666666666667
+      }
+    ],
+    "V3 ensemble": [
+      {
+        "persistence": 1,
+        "threshold": 0.12245712483889115,
+        "dev_recall": 0.9940476190476191,
+        "dev_cost": 0.009238095238095217,
+        "dev_clean_alarm_pct": 1.3142857142857143,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 3,
+        "threshold": 0.09687257558298219,
+        "dev_recall": 0.9940476190476191,
+        "dev_cost": 0.009517559523809503,
+        "dev_clean_alarm_pct": 1.4260714285714282,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 5,
+        "threshold": 0.09078582878750545,
+        "dev_recall": 0.9940476190476191,
+        "dev_cost": 0.009463541666666644,
+        "dev_clean_alarm_pct": 1.4044642857142857,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 8,
+        "threshold": 0.08200093584722283,
+        "dev_recall": 0.9880952380952381,
+        "dev_cost": 0.015703869047619005,
+        "dev_clean_alarm_pct": 1.519642857142857,
+        "calibration_block_pct": 4.666666666666667
+      },
+      {
+        "persistence": 12,
+        "threshold": 0.07542178215850283,
+        "dev_recall": 0.9642857142857143,
+        "dev_cost": 0.03985223214285713,
+        "dev_clean_alarm_pct": 1.6551785714285714,
+        "calibration_block_pct": 4.666666666666667
+      }
+    ]
+  },
+  "summary": {
+    "nominal": {
+      "GMO": {
+        "rmse": {
+          "mean": 0.26709554953228565,
+          "sd": 0.015992257503004547
+        },
+        "mae": {
+          "mean": 0.18217773927937997,
+          "sd": 0.01293492325062056
+        },
+        "raw_rmse": {
+          "mean": 1.004768187560595,
+          "sd": 0.08550272726966296
+        },
+        "clean_rmse": {
+          "mean": 0.2676435731997969,
+          "sd": 0.005906899638469759
+        },
+        "clean_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_onsets_per_min": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_block_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "outside_alarm_pct": {
+          "mean": 0.37774626015976065,
+          "sd": 0.08987980867862601
+        },
+        "detected": 20,
+        "events": 24,
+        "delay_ms": 28.45,
+        "outside_onsets_per_min": 0.7630190118903796
+      },
+      "GMO+MLP V2": {
+        "rmse": {
+          "mean": 0.24317074636555508,
+          "sd": 0.09863547213759653
+        },
+        "mae": {
+          "mean": 0.177486000778483,
+          "sd": 0.0694169738047233
+        },
+        "raw_rmse": {
+          "mean": 1.0903838684843503,
+          "sd": 0.13793520210279503
+        },
+        "clean_rmse": {
+          "mean": 0.03433215403338293,
+          "sd": 0.01618546092191346
+        },
+        "clean_alarm_pct": {
+          "mean": 0.155,
+          "sd": 0.43840620433565947
+        },
+        "clean_onsets_per_min": {
+          "mean": 29.25,
+          "sd": 82.73149339882606
+        },
+        "clean_block_alarm_pct": {
+          "mean": 5.0,
+          "sd": 14.142135623730951
+        },
+        "outside_alarm_pct": {
+          "mean": 2.0574482140242916,
+          "sd": 0.5243706997330366
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 8.291666666666666,
+        "outside_onsets_per_min": 19.83849430914987
+      },
+      "V3 seed 11": {
+        "rmse": {
+          "mean": 0.23652034237481595,
+          "sd": 0.14890056171916827
+        },
+        "mae": {
+          "mean": 0.16895046997269708,
+          "sd": 0.09387284496931915
+        },
+        "raw_rmse": {
+          "mean": 1.0873526798461484,
+          "sd": 0.13362760078363536
+        },
+        "clean_rmse": {
+          "mean": 0.02989273700966048,
+          "sd": 0.012413429312077328
+        },
+        "clean_alarm_pct": {
+          "mean": 0.69,
+          "sd": 1.9516147160748711
+        },
+        "clean_onsets_per_min": {
+          "mean": 79.5,
+          "sd": 224.8599564173221
+        },
+        "clean_block_alarm_pct": {
+          "mean": 3.75,
+          "sd": 10.606601717798213
+        },
+        "outside_alarm_pct": {
+          "mean": 3.4655012625985204,
+          "sd": 2.212888728034447
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 5.291666666666667,
+        "outside_onsets_per_min": 186.93965791314298
+      },
+      "V3 seed 22": {
+        "rmse": {
+          "mean": 0.3693437562019818,
+          "sd": 0.1769682746227429
+        },
+        "mae": {
+          "mean": 0.2644710269552875,
+          "sd": 0.11608609084856365
+        },
+        "raw_rmse": {
+          "mean": 1.1836644732727768,
+          "sd": 0.1722874590282575
+        },
+        "clean_rmse": {
+          "mean": 0.033044141203288344,
+          "sd": 0.006940957271501025
+        },
+        "clean_alarm_pct": {
+          "mean": 0.14250000000000002,
+          "sd": 0.4030508652763321
+        },
+        "clean_onsets_per_min": {
+          "mean": 9.0,
+          "sd": 25.45584412271571
+        },
+        "clean_block_alarm_pct": {
+          "mean": 2.5,
+          "sd": 7.0710678118654755
+        },
+        "outside_alarm_pct": {
+          "mean": 2.5811295058354538,
+          "sd": 1.0844097694607606
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 11.583333333333334,
+        "outside_onsets_per_min": 25.942646404272903
+      },
+      "V3 seed 33": {
+        "rmse": {
+          "mean": 0.3199810534332165,
+          "sd": 0.11480282122075695
+        },
+        "mae": {
+          "mean": 0.22683820968627894,
+          "sd": 0.07901073837334707
+        },
+        "raw_rmse": {
+          "mean": 1.124999739124533,
+          "sd": 0.14785580029612339
+        },
+        "clean_rmse": {
+          "mean": 0.035088657815986544,
+          "sd": 0.008623804640377389
+        },
+        "clean_alarm_pct": {
+          "mean": 0.565,
+          "sd": 1.5899955076306709
+        },
+        "clean_onsets_per_min": {
+          "mean": 32.25,
+          "sd": 86.47006087988737
+        },
+        "clean_block_alarm_pct": {
+          "mean": 3.75,
+          "sd": 7.44023809142845
+        },
+        "outside_alarm_pct": {
+          "mean": 3.11640290540259,
+          "sd": 2.5277051491913114
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 6.291666666666667,
+        "outside_onsets_per_min": 51.12227379665543
+      },
+      "V3 ensemble": {
+        "rmse": {
+          "mean": 0.2665243215013099,
+          "sd": 0.15074864573603286
+        },
+        "mae": {
+          "mean": 0.18857728531165968,
+          "sd": 0.09530013544943565
+        },
+        "raw_rmse": {
+          "mean": 1.1216842014177748,
+          "sd": 0.14461831645992027
+        },
+        "clean_rmse": {
+          "mean": 0.019817652531712283,
+          "sd": 0.0032908701310376634
+        },
+        "clean_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_onsets_per_min": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_block_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "outside_alarm_pct": {
+          "mean": 2.5838942607711304,
+          "sd": 1.2885109102867005
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 4.458333333333333,
+        "outside_onsets_per_min": 77.82793921281872
+      }
+    },
+    "mass_minus15": {
+      "GMO": {
+        "rmse": {
+          "mean": 1.530137594645102,
+          "sd": 0.16971705083041566
+        },
+        "mae": {
+          "mean": 1.2172505602514005,
+          "sd": 0.15504178179709435
+        },
+        "raw_rmse": {
+          "mean": 1.7248243638905023,
+          "sd": 0.2592926072124259
+        },
+        "clean_rmse": {
+          "mean": 1.509196044055372,
+          "sd": 0.07869278448960931
+        },
+        "clean_alarm_pct": {
+          "mean": 78.91874999999999,
+          "sd": 12.758234805690908
+        },
+        "clean_onsets_per_min": {
+          "mean": 444.75,
+          "sd": 242.39740097616559
+        },
+        "clean_block_alarm_pct": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "outside_alarm_pct": {
+          "mean": 78.99704095060116,
+          "sd": 12.562860089367588
+        },
+        "detected": 8,
+        "events": 24,
+        "delay_ms": 25.25,
+        "outside_onsets_per_min": 435.6838557894067
+      },
+      "GMO+MLP V2": {
+        "rmse": {
+          "mean": 0.2519681091767776,
+          "sd": 0.07592127499395372
+        },
+        "mae": {
+          "mean": 0.18113050069812836,
+          "sd": 0.04985466602988473
+        },
+        "raw_rmse": {
+          "mean": 1.072533113313976,
+          "sd": 0.10515055650681533
+        },
+        "clean_rmse": {
+          "mean": 0.040615376279906704,
+          "sd": 0.037146611296305546
+        },
+        "clean_alarm_pct": {
+          "mean": 3.9699999999999998,
+          "sd": 11.228855685242374
+        },
+        "clean_onsets_per_min": {
+          "mean": 41.25,
+          "sd": 116.67261889578035
+        },
+        "clean_block_alarm_pct": {
+          "mean": 7.5,
+          "sd": 21.213203435596427
+        },
+        "outside_alarm_pct": {
+          "mean": 4.129869858687604,
+          "sd": 6.827448746362286
+        },
+        "detected": 23,
+        "events": 24,
+        "delay_ms": 8.608695652173912,
+        "outside_onsets_per_min": 60.27850193933998
+      },
+      "V3 seed 11": {
+        "rmse": {
+          "mean": 0.3337700626186803,
+          "sd": 0.1370755822205975
+        },
+        "mae": {
+          "mean": 0.24068832802687218,
+          "sd": 0.0917117388484441
+        },
+        "raw_rmse": {
+          "mean": 1.108788070579364,
+          "sd": 0.13819965664162637
+        },
+        "clean_rmse": {
+          "mean": 0.03011183767203099,
+          "sd": 0.014405761573092653
+        },
+        "clean_alarm_pct": {
+          "mean": 0.84375,
+          "sd": 1.6125838848612764
+        },
+        "clean_onsets_per_min": {
+          "mean": 84.75,
+          "sd": 112.72691401283521
+        },
+        "clean_block_alarm_pct": {
+          "mean": 7.5,
+          "sd": 7.0710678118654755
+        },
+        "outside_alarm_pct": {
+          "mean": 2.766534778939752,
+          "sd": 1.7112280824305635
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 3.9583333333333335,
+        "outside_onsets_per_min": 159.47097348508933
+      },
+      "V3 seed 22": {
+        "rmse": {
+          "mean": 0.3512347316011072,
+          "sd": 0.19309839291446898
+        },
+        "mae": {
+          "mean": 0.24904074303707224,
+          "sd": 0.12539092989819658
+        },
+        "raw_rmse": {
+          "mean": 1.114805667317474,
+          "sd": 0.14216664901820017
+        },
+        "clean_rmse": {
+          "mean": 0.037966334254505595,
+          "sd": 0.014087194118048678
+        },
+        "clean_alarm_pct": {
+          "mean": 1.4437499999999999,
+          "sd": 2.4255363913399206
+        },
+        "clean_onsets_per_min": {
+          "mean": 19.5,
+          "sd": 36.67229394048241
+        },
+        "clean_block_alarm_pct": {
+          "mean": 8.75,
+          "sd": 9.910312089651148
+        },
+        "outside_alarm_pct": {
+          "mean": 4.497284650650544,
+          "sd": 3.135057876202205
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 11.166666666666666,
+        "outside_onsets_per_min": 28.231703439944045
+      },
+      "V3 seed 33": {
+        "rmse": {
+          "mean": 0.2657854335581446,
+          "sd": 0.08953619855383045
+        },
+        "mae": {
+          "mean": 0.1945499593642723,
+          "sd": 0.06256857931242671
+        },
+        "raw_rmse": {
+          "mean": 1.103415454078533,
+          "sd": 0.10724937145040317
+        },
+        "clean_rmse": {
+          "mean": 0.03933733682290817,
+          "sd": 0.0093438417400188
+        },
+        "clean_alarm_pct": {
+          "mean": 1.0625,
+          "sd": 1.22106218397871
+        },
+        "clean_onsets_per_min": {
+          "mean": 61.5,
+          "sd": 99.5633323209762
+        },
+        "clean_block_alarm_pct": {
+          "mean": 10.0,
+          "sd": 9.258200997725515
+        },
+        "outside_alarm_pct": {
+          "mean": 2.9194711675850225,
+          "sd": 1.3626812872881424
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 6.25,
+        "outside_onsets_per_min": 80.88001526038023
+      },
+      "V3 ensemble": {
+        "rmse": {
+          "mean": 0.2899078031380616,
+          "sd": 0.1359801047151801
+        },
+        "mae": {
+          "mean": 0.2080316074514237,
+          "sd": 0.09068770201085098
+        },
+        "raw_rmse": {
+          "mean": 1.0999714809774794,
+          "sd": 0.128823712975681
+        },
+        "clean_rmse": {
+          "mean": 0.026455449035968966,
+          "sd": 0.012061159543904946
+        },
+        "clean_alarm_pct": {
+          "mean": 1.5824999999999998,
+          "sd": 2.315350945321249
+        },
+        "clean_onsets_per_min": {
+          "mean": 196.5,
+          "sd": 349.3974405008878
+        },
+        "clean_block_alarm_pct": {
+          "mean": 12.5,
+          "sd": 11.649647450214351
+        },
+        "outside_alarm_pct": {
+          "mean": 3.9547090316252937,
+          "sd": 2.5079584859757067
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 3.7083333333333335,
+        "outside_onsets_per_min": 286.8951484707827
+      }
+    },
+    "mass_plus15": {
+      "GMO": {
+        "rmse": {
+          "mean": 1.5057756016025863,
+          "sd": 0.16643919967963736
+        },
+        "mae": {
+          "mean": 1.1991285540072998,
+          "sd": 0.15648573418255923
+        },
+        "raw_rmse": {
+          "mean": 1.8609541312662106,
+          "sd": 0.1365877949266758
+        },
+        "clean_rmse": {
+          "mean": 1.4969955480156716,
+          "sd": 0.08298640137305825
+        },
+        "clean_alarm_pct": {
+          "mean": 78.69749999999999,
+          "sd": 13.624919134753474
+        },
+        "clean_onsets_per_min": {
+          "mean": 450.75,
+          "sd": 249.63044113820965
+        },
+        "clean_block_alarm_pct": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "outside_alarm_pct": {
+          "mean": 78.50114602139905,
+          "sd": 13.271360544220697
+        },
+        "detected": 11,
+        "events": 24,
+        "delay_ms": 27.0,
+        "outside_onsets_per_min": 446.366121955872
+      },
+      "GMO+MLP V2": {
+        "rmse": {
+          "mean": 0.376658327663014,
+          "sd": 0.24766442258984467
+        },
+        "mae": {
+          "mean": 0.25738963481101185,
+          "sd": 0.17040726184231608
+        },
+        "raw_rmse": {
+          "mean": 1.1809765210818666,
+          "sd": 0.2244674530163085
+        },
+        "clean_rmse": {
+          "mean": 0.036817773099844235,
+          "sd": 0.013298063042100204
+        },
+        "clean_alarm_pct": {
+          "mean": 0.655,
+          "sd": 1.8526197667087543
+        },
+        "clean_onsets_per_min": {
+          "mean": 10.5,
+          "sd": 29.698484809834994
+        },
+        "clean_block_alarm_pct": {
+          "mean": 3.75,
+          "sd": 10.606601717798213
+        },
+        "outside_alarm_pct": {
+          "mean": 2.6021204370269295,
+          "sd": 2.2288009849412744
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 8.791666666666666,
+        "outside_onsets_per_min": 19.075475297259487
+      },
+      "V3 seed 11": {
+        "rmse": {
+          "mean": 0.3293475148564214,
+          "sd": 0.1434972781815392
+        },
+        "mae": {
+          "mean": 0.25019823377265304,
+          "sd": 0.12452088621570713
+        },
+        "raw_rmse": {
+          "mean": 1.1520894340449206,
+          "sd": 0.159431899672155
+        },
+        "clean_rmse": {
+          "mean": 0.03222684625495795,
+          "sd": 0.008183864299431324
+        },
+        "clean_alarm_pct": {
+          "mean": 0.7537499999999999,
+          "sd": 0.6934579501104797
+        },
+        "clean_onsets_per_min": {
+          "mean": 172.5,
+          "sd": 195.81259262001365
+        },
+        "clean_block_alarm_pct": {
+          "mean": 12.5,
+          "sd": 7.0710678118654755
+        },
+        "outside_alarm_pct": {
+          "mean": 2.804905090338096,
+          "sd": 0.9772068783319561
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 5.5,
+        "outside_onsets_per_min": 210.59324728174477
+      },
+      "V3 seed 22": {
+        "rmse": {
+          "mean": 0.4390980700056379,
+          "sd": 0.19710593207362265
+        },
+        "mae": {
+          "mean": 0.3209432142706976,
+          "sd": 0.15417351220451572
+        },
+        "raw_rmse": {
+          "mean": 1.2244413460126973,
+          "sd": 0.2116540291503696
+        },
+        "clean_rmse": {
+          "mean": 0.03894136936223587,
+          "sd": 0.007383229097248229
+        },
+        "clean_alarm_pct": {
+          "mean": 0.7124999999999999,
+          "sd": 0.7587725049616084
+        },
+        "clean_onsets_per_min": {
+          "mean": 39.75,
+          "sd": 35.991070321083015
+        },
+        "clean_block_alarm_pct": {
+          "mean": 13.75,
+          "sd": 13.024701806293193
+        },
+        "outside_alarm_pct": {
+          "mean": 3.3919940027938527,
+          "sd": 2.1635182849940815
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 11.291666666666666,
+        "outside_onsets_per_min": 45.78114071342277
+      },
+      "V3 seed 33": {
+        "rmse": {
+          "mean": 0.41097793092798884,
+          "sd": 0.17244020495060677
+        },
+        "mae": {
+          "mean": 0.2860842481597082,
+          "sd": 0.11174438938289015
+        },
+        "raw_rmse": {
+          "mean": 1.1780311381939546,
+          "sd": 0.1949139587860662
+        },
+        "clean_rmse": {
+          "mean": 0.039843356026110055,
+          "sd": 0.007895831837470084
+        },
+        "clean_alarm_pct": {
+          "mean": 0.6175,
+          "sd": 0.9685298136867031
+        },
+        "clean_onsets_per_min": {
+          "mean": 64.5,
+          "sd": 89.55604789340424
+        },
+        "clean_block_alarm_pct": {
+          "mean": 11.25,
+          "sd": 3.5355339059327378
+        },
+        "outside_alarm_pct": {
+          "mean": 2.903301292085742,
+          "sd": 1.407385621031756
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 6.375,
+        "outside_onsets_per_min": 87.74718636739365
+      },
+      "V3 ensemble": {
+        "rmse": {
+          "mean": 0.36256692273889757,
+          "sd": 0.17099124870656593
+        },
+        "mae": {
+          "mean": 0.2613620072947567,
+          "sd": 0.1332359646740969
+        },
+        "raw_rmse": {
+          "mean": 1.1753618231462817,
+          "sd": 0.1825564404846301
+        },
+        "clean_rmse": {
+          "mean": 0.026007490647642895,
+          "sd": 0.0056838266524563774
+        },
+        "clean_alarm_pct": {
+          "mean": 1.13875,
+          "sd": 1.2899993078624943
+        },
+        "clean_onsets_per_min": {
+          "mean": 179.25,
+          "sd": 187.64994004795204
+        },
+        "clean_block_alarm_pct": {
+          "mean": 12.5,
+          "sd": 8.864052604279182
+        },
+        "outside_alarm_pct": {
+          "mean": 3.4100047681381547,
+          "sd": 1.6002813303653076
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 4.333333333333333,
+        "outside_onsets_per_min": 219.7494754244293
+      }
+    },
+    "noise3": {
+      "GMO": {
+        "rmse": {
+          "mean": 0.801281448065875,
+          "sd": 0.04798297267381116
+        },
+        "mae": {
+          "mean": 0.5465215895736377,
+          "sd": 0.03880623618848899
+        },
+        "raw_rmse": {
+          "mean": 1.2622095574068957,
+          "sd": 0.05899206085047019
+        },
+        "clean_rmse": {
+          "mean": 0.8029290801383024,
+          "sd": 0.01771863542505129
+        },
+        "clean_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_onsets_per_min": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_block_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "outside_alarm_pct": {
+          "mean": 0.36758433113489053,
+          "sd": 0.15955515506939635
+        },
+        "detected": 18,
+        "events": 24,
+        "delay_ms": 30.38888888888889,
+        "outside_onsets_per_min": 0.7630190118903796
+      },
+      "GMO+MLP V2": {
+        "rmse": {
+          "mean": 0.29315432414261816,
+          "sd": 0.08366530166443789
+        },
+        "mae": {
+          "mean": 0.20794577908241776,
+          "sd": 0.061184384854647125
+        },
+        "raw_rmse": {
+          "mean": 1.1075595558096978,
+          "sd": 0.1353980253590431
+        },
+        "clean_rmse": {
+          "mean": 0.042965667017660365,
+          "sd": 0.01843194195313017
+        },
+        "clean_alarm_pct": {
+          "mean": 0.1275,
+          "sd": 0.3408707337728734
+        },
+        "clean_onsets_per_min": {
+          "mean": 27.75,
+          "sd": 73.75974511886548
+        },
+        "clean_block_alarm_pct": {
+          "mean": 6.25,
+          "sd": 14.078859531733588
+        },
+        "outside_alarm_pct": {
+          "mean": 1.8438893188750691,
+          "sd": 0.19849568644751775
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 8.208333333333334,
+        "outside_onsets_per_min": 24.416608380492146
+      },
+      "V3 seed 11": {
+        "rmse": {
+          "mean": 0.28194522988305526,
+          "sd": 0.1425962433798948
+        },
+        "mae": {
+          "mean": 0.20331443002359795,
+          "sd": 0.09573765808226212
+        },
+        "raw_rmse": {
+          "mean": 1.1058255849764582,
+          "sd": 0.14194621329439852
+        },
+        "clean_rmse": {
+          "mean": 0.03324196434986093,
+          "sd": 0.009642205778168694
+        },
+        "clean_alarm_pct": {
+          "mean": 0.54375,
+          "sd": 1.4695668701063878
+        },
+        "clean_onsets_per_min": {
+          "mean": 150.75,
+          "sd": 387.92331716461695
+        },
+        "clean_block_alarm_pct": {
+          "mean": 21.25,
+          "sd": 24.16461403433896
+        },
+        "outside_alarm_pct": {
+          "mean": 3.1540172128746615,
+          "sd": 1.629849436418382
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 4.916666666666667,
+        "outside_onsets_per_min": 409.7412093851338
+      },
+      "V3 seed 22": {
+        "rmse": {
+          "mean": 0.3818599780588525,
+          "sd": 0.17135049339350733
+        },
+        "mae": {
+          "mean": 0.27239229583926045,
+          "sd": 0.1178865612041679
+        },
+        "raw_rmse": {
+          "mean": 1.1889851359313441,
+          "sd": 0.17474998039815084
+        },
+        "clean_rmse": {
+          "mean": 0.03692125421802908,
+          "sd": 0.004977276390100503
+        },
+        "clean_alarm_pct": {
+          "mean": 0.01,
+          "sd": 0.028284271247461905
+        },
+        "clean_onsets_per_min": {
+          "mean": 1.5,
+          "sd": 4.242640687119285
+        },
+        "clean_block_alarm_pct": {
+          "mean": 1.25,
+          "sd": 3.5355339059327378
+        },
+        "outside_alarm_pct": {
+          "mean": 1.8517502274679356,
+          "sd": 0.39381978612600915
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 11.75,
+        "outside_onsets_per_min": 14.497361225917212
+      },
+      "V3 seed 33": {
+        "rmse": {
+          "mean": 0.35570695349692666,
+          "sd": 0.11595041446133224
+        },
+        "mae": {
+          "mean": 0.25427700355626337,
+          "sd": 0.08464107605460444
+        },
+        "raw_rmse": {
+          "mean": 1.1423680308496853,
+          "sd": 0.15491195923137116
+        },
+        "clean_rmse": {
+          "mean": 0.04160566399545075,
+          "sd": 0.008263163407359992
+        },
+        "clean_alarm_pct": {
+          "mean": 0.285,
+          "sd": 0.7700092763819704
+        },
+        "clean_onsets_per_min": {
+          "mean": 56.25,
+          "sd": 140.08747267332652
+        },
+        "clean_block_alarm_pct": {
+          "mean": 10.0,
+          "sd": 14.142135623730951
+        },
+        "outside_alarm_pct": {
+          "mean": 2.353747944112867,
+          "sd": 1.2401145894094383
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 6.416666666666667,
+        "outside_onsets_per_min": 127.42417498569338
+      },
+      "V3 ensemble": {
+        "rmse": {
+          "mean": 0.3008891195994748,
+          "sd": 0.1472815759739218
+        },
+        "mae": {
+          "mean": 0.21286976983271666,
+          "sd": 0.0993810776319529
+        },
+        "raw_rmse": {
+          "mean": 1.1354919623458137,
+          "sd": 0.15159175386916604
+        },
+        "clean_rmse": {
+          "mean": 0.024142604469075138,
+          "sd": 0.002516353659944509
+        },
+        "clean_alarm_pct": {
+          "mean": 0.08374999999999999,
+          "sd": 0.09210824377561745
+        },
+        "clean_onsets_per_min": {
+          "mean": 43.5,
+          "sd": 47.107779157405176
+        },
+        "clean_block_alarm_pct": {
+          "mean": 23.75,
+          "sd": 19.226098333849674
+        },
+        "outside_alarm_pct": {
+          "mean": 2.960311737640599,
+          "sd": 1.258177275319832
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 4.25,
+        "outside_onsets_per_min": 336.49138424365736
+      }
+    },
+    "weak": {
+      "GMO": {
+        "rmse": {
+          "mean": 0.26700357633254396,
+          "sd": 0.01602551419239359
+        },
+        "mae": {
+          "mean": 0.18210578347714165,
+          "sd": 0.012959679473782433
+        },
+        "raw_rmse": {
+          "mean": 0.3642215622688818,
+          "sd": 0.015562168318927653
+        },
+        "clean_rmse": {
+          "mean": 0.2676435731997969,
+          "sd": 0.005906899638469759
+        },
+        "clean_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_onsets_per_min": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_block_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "outside_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "detected": 0,
+        "events": 24,
+        "delay_ms": null,
+        "outside_onsets_per_min": 0.0
+      },
+      "GMO+MLP V2": {
+        "rmse": {
+          "mean": 0.20660636588578063,
+          "sd": 0.0586452983977775
+        },
+        "mae": {
+          "mean": 0.1453398265604763,
+          "sd": 0.035474892680121994
+        },
+        "raw_rmse": {
+          "mean": 0.3811237295774221,
+          "sd": 0.05593190621003138
+        },
+        "clean_rmse": {
+          "mean": 0.03433215403338293,
+          "sd": 0.01618546092191346
+        },
+        "clean_alarm_pct": {
+          "mean": 0.155,
+          "sd": 0.43840620433565947
+        },
+        "clean_onsets_per_min": {
+          "mean": 29.25,
+          "sd": 82.73149339882606
+        },
+        "clean_block_alarm_pct": {
+          "mean": 5.0,
+          "sd": 14.142135623730951
+        },
+        "outside_alarm_pct": {
+          "mean": 0.7501151934612853,
+          "sd": 0.44718171352599173
+        },
+        "detected": 20,
+        "events": 24,
+        "delay_ms": 18.35,
+        "outside_onsets_per_min": 22.890570356711386
+      },
+      "V3 seed 11": {
+        "rmse": {
+          "mean": 0.16873452623559793,
+          "sd": 0.04221869257082214
+        },
+        "mae": {
+          "mean": 0.1333211998131691,
+          "sd": 0.033065100604939245
+        },
+        "raw_rmse": {
+          "mean": 0.35933556648399134,
+          "sd": 0.03641137486775554
+        },
+        "clean_rmse": {
+          "mean": 0.02989273700966048,
+          "sd": 0.012413429312077328
+        },
+        "clean_alarm_pct": {
+          "mean": 0.69,
+          "sd": 1.9516147160748711
+        },
+        "clean_onsets_per_min": {
+          "mean": 79.5,
+          "sd": 224.8599564173221
+        },
+        "clean_block_alarm_pct": {
+          "mean": 3.75,
+          "sd": 10.606601717798213
+        },
+        "outside_alarm_pct": {
+          "mean": 1.2836287612820545,
+          "sd": 2.056019603424025
+        },
+        "detected": 21,
+        "events": 24,
+        "delay_ms": 17.476190476190474,
+        "outside_onsets_per_min": 96.14039549818783
+      },
+      "V3 seed 22": {
+        "rmse": {
+          "mean": 0.22279386074125143,
+          "sd": 0.057930290902744326
+        },
+        "mae": {
+          "mean": 0.17220703621297162,
+          "sd": 0.04896778812845734
+        },
+        "raw_rmse": {
+          "mean": 0.40220339478306294,
+          "sd": 0.05588767007053273
+        },
+        "clean_rmse": {
+          "mean": 0.033044141203288344,
+          "sd": 0.006940957271501025
+        },
+        "clean_alarm_pct": {
+          "mean": 0.14250000000000002,
+          "sd": 0.4030508652763321
+        },
+        "clean_onsets_per_min": {
+          "mean": 9.0,
+          "sd": 25.45584412271571
+        },
+        "clean_block_alarm_pct": {
+          "mean": 2.5,
+          "sd": 7.0710678118654755
+        },
+        "outside_alarm_pct": {
+          "mean": 0.6941768590697412,
+          "sd": 0.49992099274254015
+        },
+        "detected": 21,
+        "events": 24,
+        "delay_ms": 26.714285714285715,
+        "outside_onsets_per_min": 9.919247154574935
+      },
+      "V3 seed 33": {
+        "rmse": {
+          "mean": 0.1874928483785081,
+          "sd": 0.07825681741623794
+        },
+        "mae": {
+          "mean": 0.13824259423568847,
+          "sd": 0.05925330183597468
+        },
+        "raw_rmse": {
+          "mean": 0.3679859716413997,
+          "sd": 0.06388192290652855
+        },
+        "clean_rmse": {
+          "mean": 0.035088657815986544,
+          "sd": 0.008623804640377389
+        },
+        "clean_alarm_pct": {
+          "mean": 0.565,
+          "sd": 1.5899955076306709
+        },
+        "clean_onsets_per_min": {
+          "mean": 32.25,
+          "sd": 86.47006087988737
+        },
+        "clean_block_alarm_pct": {
+          "mean": 3.75,
+          "sd": 7.44023809142845
+        },
+        "outside_alarm_pct": {
+          "mean": 1.2227353521700437,
+          "sd": 1.7543869758165178
+        },
+        "detected": 22,
+        "events": 24,
+        "delay_ms": 18.272727272727273,
+        "outside_onsets_per_min": 41.203026642080495
+      },
+      "V3 ensemble": {
+        "rmse": {
+          "mean": 0.17384438239679448,
+          "sd": 0.05566694130632949
+        },
+        "mae": {
+          "mean": 0.1344292752348796,
+          "sd": 0.04221303752134788
+        },
+        "raw_rmse": {
+          "mean": 0.3669020268671779,
+          "sd": 0.04618458827968159
+        },
+        "clean_rmse": {
+          "mean": 0.019817652531712283,
+          "sd": 0.0032908701310376634
+        },
+        "clean_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_onsets_per_min": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_block_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "outside_alarm_pct": {
+          "mean": 0.6664287996398608,
+          "sd": 0.16115751771337797
+        },
+        "detected": 22,
+        "events": 24,
+        "delay_ms": 15.5,
+        "outside_onsets_per_min": 10.682266166465313
+      }
+    },
+    "strong": {
+      "GMO": {
+        "rmse": {
+          "mean": 0.26717862798605013,
+          "sd": 0.015987031253256727
+        },
+        "mae": {
+          "mean": 0.18224099990062956,
+          "sd": 0.012937298275570363
+        },
+        "raw_rmse": {
+          "mean": 1.9139671220486547,
+          "sd": 0.12375892701577863
+        },
+        "clean_rmse": {
+          "mean": 0.2676435731997969,
+          "sd": 0.005906899638469759
+        },
+        "clean_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_onsets_per_min": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_block_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "outside_alarm_pct": {
+          "mean": 0.9080423790637,
+          "sd": 0.06845472074202844
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 18.833333333333332,
+        "outside_onsets_per_min": 0.0
+      },
+      "GMO+MLP V2": {
+        "rmse": {
+          "mean": 0.40205616569771596,
+          "sd": 0.184036802698398
+        },
+        "mae": {
+          "mean": 0.29205898868185187,
+          "sd": 0.13867728546955363
+        },
+        "raw_rmse": {
+          "mean": 2.06492955025677,
+          "sd": 0.1975033177267708
+        },
+        "clean_rmse": {
+          "mean": 0.03433215403338293,
+          "sd": 0.01618546092191346
+        },
+        "clean_alarm_pct": {
+          "mean": 0.155,
+          "sd": 0.43840620433565947
+        },
+        "clean_onsets_per_min": {
+          "mean": 29.25,
+          "sd": 82.73149339882606
+        },
+        "clean_block_alarm_pct": {
+          "mean": 5.0,
+          "sd": 14.142135623730951
+        },
+        "outside_alarm_pct": {
+          "mean": 2.901346300556673,
+          "sd": 0.45223662939701564
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 6.25,
+        "outside_onsets_per_min": 17.54943727347873
+      },
+      "V3 seed 11": {
+        "rmse": {
+          "mean": 0.29910927791082886,
+          "sd": 0.20099795562817274
+        },
+        "mae": {
+          "mean": 0.20621216014554444,
+          "sd": 0.11917411516829544
+        },
+        "raw_rmse": {
+          "mean": 2.0314550585293567,
+          "sd": 0.1454854491506007
+        },
+        "clean_rmse": {
+          "mean": 0.02989273700966048,
+          "sd": 0.012413429312077328
+        },
+        "clean_alarm_pct": {
+          "mean": 0.69,
+          "sd": 1.9516147160748711
+        },
+        "clean_onsets_per_min": {
+          "mean": 79.5,
+          "sd": 224.8599564173221
+        },
+        "clean_block_alarm_pct": {
+          "mean": 3.75,
+          "sd": 10.606601717798213
+        },
+        "outside_alarm_pct": {
+          "mean": 6.5249243587545624,
+          "sd": 2.434498303087787
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 2.5833333333333335,
+        "outside_onsets_per_min": 305.2076047561518
+      },
+      "V3 seed 22": {
+        "rmse": {
+          "mean": 0.4978348162700621,
+          "sd": 0.21115457077353353
+        },
+        "mae": {
+          "mean": 0.3534087573938857,
+          "sd": 0.1274381175747281
+        },
+        "raw_rmse": {
+          "mean": 2.1546460763995947,
+          "sd": 0.19268715847429993
+        },
+        "clean_rmse": {
+          "mean": 0.033044141203288344,
+          "sd": 0.006940957271501025
+        },
+        "clean_alarm_pct": {
+          "mean": 0.14250000000000002,
+          "sd": 0.4030508652763321
+        },
+        "clean_onsets_per_min": {
+          "mean": 9.0,
+          "sd": 25.45584412271571
+        },
+        "clean_block_alarm_pct": {
+          "mean": 2.5,
+          "sd": 7.0710678118654755
+        },
+        "outside_alarm_pct": {
+          "mean": 4.949386003449342,
+          "sd": 2.048362965975654
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 9.208333333333334,
+        "outside_onsets_per_min": 51.885292808545806
+      },
+      "V3 seed 33": {
+        "rmse": {
+          "mean": 0.41668333992195744,
+          "sd": 0.14378173775662845
+        },
+        "mae": {
+          "mean": 0.29368423963543905,
+          "sd": 0.09833579738888962
+        },
+        "raw_rmse": {
+          "mean": 2.0666482599862883,
+          "sd": 0.19358965754418195
+        },
+        "clean_rmse": {
+          "mean": 0.035088657815986544,
+          "sd": 0.008623804640377389
+        },
+        "clean_alarm_pct": {
+          "mean": 0.565,
+          "sd": 1.5899955076306709
+        },
+        "clean_onsets_per_min": {
+          "mean": 32.25,
+          "sd": 86.47006087988737
+        },
+        "clean_block_alarm_pct": {
+          "mean": 3.75,
+          "sd": 7.44023809142845
+        },
+        "outside_alarm_pct": {
+          "mean": 5.361736382006162,
+          "sd": 3.0396518159198878
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 4.083333333333333,
+        "outside_onsets_per_min": 128.18719399758376
+      },
+      "V3 ensemble": {
+        "rmse": {
+          "mean": 0.3508903975269628,
+          "sd": 0.1698744970057161
+        },
+        "mae": {
+          "mean": 0.23819314390888577,
+          "sd": 0.10220130500473466
+        },
+        "raw_rmse": {
+          "mean": 2.0730002872592737,
+          "sd": 0.16777925594237633
+        },
+        "clean_rmse": {
+          "mean": 0.019817652531712283,
+          "sd": 0.0032908701310376634
+        },
+        "clean_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_onsets_per_min": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_block_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "outside_alarm_pct": {
+          "mean": 6.364633169619995,
+          "sd": 2.6894990478726473
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 2.1666666666666665,
+        "outside_onsets_per_min": 247.21815985248298
+      }
+    },
+    "short": {
+      "GMO": {
+        "rmse": {
+          "mean": 0.2712528429474781,
+          "sd": 0.025916336748411387
+        },
+        "mae": {
+          "mean": 0.18555047695390015,
+          "sd": 0.018478524534571755
+        },
+        "raw_rmse": {
+          "mean": 1.513969091987553,
+          "sd": 0.1379085472258554
+        },
+        "clean_rmse": {
+          "mean": 0.2676435731997969,
+          "sd": 0.005906899638469759
+        },
+        "clean_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_onsets_per_min": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_block_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "outside_alarm_pct": {
+          "mean": 0.030163772170834127,
+          "sd": 0.04266120124893936
+        },
+        "detected": 1,
+        "events": 24,
+        "delay_ms": 23.0,
+        "outside_onsets_per_min": 2.2623581312921837
+      },
+      "GMO+MLP V2": {
+        "rmse": {
+          "mean": 0.24384062253644967,
+          "sd": 0.08626814120338862
+        },
+        "mae": {
+          "mean": 0.18245909957577172,
+          "sd": 0.06734301995203942
+        },
+        "raw_rmse": {
+          "mean": 1.6253127149085715,
+          "sd": 0.18536590157622002
+        },
+        "clean_rmse": {
+          "mean": 0.03433215403338293,
+          "sd": 0.01618546092191346
+        },
+        "clean_alarm_pct": {
+          "mean": 0.155,
+          "sd": 0.43840620433565947
+        },
+        "clean_onsets_per_min": {
+          "mean": 29.25,
+          "sd": 82.73149339882606
+        },
+        "clean_block_alarm_pct": {
+          "mean": 5.0,
+          "sd": 14.142135623730951
+        },
+        "outside_alarm_pct": {
+          "mean": 1.400106300913583,
+          "sd": 0.40659960928508804
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 8.291666666666666,
+        "outside_onsets_per_min": 24.131820067116625
+      },
+      "V3 seed 11": {
+        "rmse": {
+          "mean": 0.22787835674037582,
+          "sd": 0.10445696920086661
+        },
+        "mae": {
+          "mean": 0.17226847748670127,
+          "sd": 0.0779840421794628
+        },
+        "raw_rmse": {
+          "mean": 1.638297871023337,
+          "sd": 0.1580033936230479
+        },
+        "clean_rmse": {
+          "mean": 0.02989273700966048,
+          "sd": 0.012413429312077328
+        },
+        "clean_alarm_pct": {
+          "mean": 0.69,
+          "sd": 1.9516147160748711
+        },
+        "clean_onsets_per_min": {
+          "mean": 79.5,
+          "sd": 224.8599564173221
+        },
+        "clean_block_alarm_pct": {
+          "mean": 3.75,
+          "sd": 10.606601717798213
+        },
+        "outside_alarm_pct": {
+          "mean": 1.8863370177354657,
+          "sd": 2.038267626838368
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 5.291666666666667,
+        "outside_onsets_per_min": 93.51080276007691
+      },
+      "V3 seed 22": {
+        "rmse": {
+          "mean": 0.34985285071488226,
+          "sd": 0.1146365080028515
+        },
+        "mae": {
+          "mean": 0.2620849147862407,
+          "sd": 0.08551865448928414
+        },
+        "raw_rmse": {
+          "mean": 1.7114262912823857,
+          "sd": 0.20202623102095152
+        },
+        "clean_rmse": {
+          "mean": 0.033044141203288344,
+          "sd": 0.006940957271501025
+        },
+        "clean_alarm_pct": {
+          "mean": 0.14250000000000002,
+          "sd": 0.4030508652763321
+        },
+        "clean_onsets_per_min": {
+          "mean": 9.0,
+          "sd": 25.45584412271571
+        },
+        "clean_block_alarm_pct": {
+          "mean": 2.5,
+          "sd": 7.0710678118654755
+        },
+        "outside_alarm_pct": {
+          "mean": 1.3310030759242195,
+          "sd": 0.5119626567501524
+        },
+        "detected": 22,
+        "events": 24,
+        "delay_ms": 11.409090909090908,
+        "outside_onsets_per_min": 12.065910033558312
+      },
+      "V3 seed 33": {
+        "rmse": {
+          "mean": 0.30027122473067125,
+          "sd": 0.12085997385376597
+        },
+        "mae": {
+          "mean": 0.22092365474092518,
+          "sd": 0.0898225216044161
+        },
+        "raw_rmse": {
+          "mean": 1.6619010332573596,
+          "sd": 0.1786400196534619
+        },
+        "clean_rmse": {
+          "mean": 0.035088657815986544,
+          "sd": 0.008623804640377389
+        },
+        "clean_alarm_pct": {
+          "mean": 0.565,
+          "sd": 1.5899955076306709
+        },
+        "clean_onsets_per_min": {
+          "mean": 32.25,
+          "sd": 86.47006087988737
+        },
+        "clean_block_alarm_pct": {
+          "mean": 3.75,
+          "sd": 7.44023809142845
+        },
+        "outside_alarm_pct": {
+          "mean": 1.8964199092637175,
+          "sd": 1.7932508275834407
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 6.291666666666667,
+        "outside_onsets_per_min": 49.771878888428034
+      },
+      "V3 ensemble": {
+        "rmse": {
+          "mean": 0.26861441843825573,
+          "sd": 0.10785953607311952
+        },
+        "mae": {
+          "mean": 0.20162386145757877,
+          "sd": 0.08274590132331582
+        },
+        "raw_rmse": {
+          "mean": 1.6664027988185635,
+          "sd": 0.17280234343810652
+        },
+        "clean_rmse": {
+          "mean": 0.019817652531712283,
+          "sd": 0.0032908701310376634
+        },
+        "clean_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_onsets_per_min": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_block_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "outside_alarm_pct": {
+          "mean": 1.3159743639447243,
+          "sd": 0.18341845397063783
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 4.458333333333333,
+        "outside_onsets_per_min": 19.607103804532258
+      }
+    },
+    "half_sine": {
+      "GMO": {
+        "rmse": {
+          "mean": 0.2670577029923009,
+          "sd": 0.01600379157519022
+        },
+        "mae": {
+          "mean": 0.18214154413969127,
+          "sd": 0.012950759471449306
+        },
+        "raw_rmse": {
+          "mean": 0.8641124628834238,
+          "sd": 0.0662627883095559
+        },
+        "clean_rmse": {
+          "mean": 0.2676435731997969,
+          "sd": 0.005906899638469759
+        },
+        "clean_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_onsets_per_min": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_block_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "outside_alarm_pct": {
+          "mean": 0.06489545881803138,
+          "sd": 0.04927912961267342
+        },
+        "detected": 16,
+        "events": 24,
+        "delay_ms": 41.375,
+        "outside_onsets_per_min": 0.0
+      },
+      "GMO+MLP V2": {
+        "rmse": {
+          "mean": 0.22512774480828965,
+          "sd": 0.07101653999730582
+        },
+        "mae": {
+          "mean": 0.15678196153075752,
+          "sd": 0.04707773743221774
+        },
+        "raw_rmse": {
+          "mean": 0.9263593216354323,
+          "sd": 0.10155201869490314
+        },
+        "clean_rmse": {
+          "mean": 0.03433215403338293,
+          "sd": 0.01618546092191346
+        },
+        "clean_alarm_pct": {
+          "mean": 0.155,
+          "sd": 0.43840620433565947
+        },
+        "clean_onsets_per_min": {
+          "mean": 29.25,
+          "sd": 82.73149339882606
+        },
+        "clean_block_alarm_pct": {
+          "mean": 5.0,
+          "sd": 14.142135623730951
+        },
+        "outside_alarm_pct": {
+          "mean": 1.570293053546175,
+          "sd": 0.553073135889112
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 16.083333333333332,
+        "outside_onsets_per_min": 24.416608380492146
+      },
+      "V3 seed 11": {
+        "rmse": {
+          "mean": 0.21080674036794828,
+          "sd": 0.10678904255293521
+        },
+        "mae": {
+          "mean": 0.14778442780368067,
+          "sd": 0.06627018954117736
+        },
+        "raw_rmse": {
+          "mean": 0.9224735814589904,
+          "sd": 0.09315899020390044
+        },
+        "clean_rmse": {
+          "mean": 0.02989273700966048,
+          "sd": 0.012413429312077328
+        },
+        "clean_alarm_pct": {
+          "mean": 0.69,
+          "sd": 1.9516147160748711
+        },
+        "clean_onsets_per_min": {
+          "mean": 79.5,
+          "sd": 224.8599564173221
+        },
+        "clean_block_alarm_pct": {
+          "mean": 3.75,
+          "sd": 10.606601717798213
+        },
+        "outside_alarm_pct": {
+          "mean": 2.161416128333314,
+          "sd": 2.113864105381482
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 13.416666666666666,
+        "outside_onsets_per_min": 130.4762510332549
+      },
+      "V3 seed 22": {
+        "rmse": {
+          "mean": 0.31299963182640517,
+          "sd": 0.1347677606694988
+        },
+        "mae": {
+          "mean": 0.21746233245156693,
+          "sd": 0.08509058095916205
+        },
+        "raw_rmse": {
+          "mean": 0.9878195501118545,
+          "sd": 0.1260271861427498
+        },
+        "clean_rmse": {
+          "mean": 0.033044141203288344,
+          "sd": 0.006940957271501025
+        },
+        "clean_alarm_pct": {
+          "mean": 0.14250000000000002,
+          "sd": 0.4030508652763321
+        },
+        "clean_onsets_per_min": {
+          "mean": 9.0,
+          "sd": 25.45584412271571
+        },
+        "clean_block_alarm_pct": {
+          "mean": 2.5,
+          "sd": 7.0710678118654755
+        },
+        "outside_alarm_pct": {
+          "mean": 1.7508960976532453,
+          "sd": 0.6619019649647017
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 19.833333333333332,
+        "outside_onsets_per_min": 26.705665416163285
+      },
+      "V3 seed 33": {
+        "rmse": {
+          "mean": 0.2723310255918007,
+          "sd": 0.09910384655900649
+        },
+        "mae": {
+          "mean": 0.18743287433967107,
+          "sd": 0.0634096829590897
+        },
+        "raw_rmse": {
+          "mean": 0.9551964296332165,
+          "sd": 0.10822633140033955
+        },
+        "clean_rmse": {
+          "mean": 0.035088657815986544,
+          "sd": 0.008623804640377389
+        },
+        "clean_alarm_pct": {
+          "mean": 0.565,
+          "sd": 1.5899955076306709
+        },
+        "clean_onsets_per_min": {
+          "mean": 32.25,
+          "sd": 86.47006087988737
+        },
+        "clean_block_alarm_pct": {
+          "mean": 3.75,
+          "sd": 7.44023809142845
+        },
+        "outside_alarm_pct": {
+          "mean": 2.333090344587101,
+          "sd": 2.2092627579831534
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 13.583333333333334,
+        "outside_onsets_per_min": 48.070197749093914
+      },
+      "V3 ensemble": {
+        "rmse": {
+          "mean": 0.22863642588215866,
+          "sd": 0.11701488759468132
+        },
+        "mae": {
+          "mean": 0.16001833941772609,
+          "sd": 0.07185251725834192
+        },
+        "raw_rmse": {
+          "mean": 0.9459657386389465,
+          "sd": 0.10339306079795559
+        },
+        "clean_rmse": {
+          "mean": 0.019817652531712283,
+          "sd": 0.0032908701310376634
+        },
+        "clean_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_onsets_per_min": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_block_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "outside_alarm_pct": {
+          "mean": 1.691863096029875,
+          "sd": 0.8502891101222989
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 12.291666666666666,
+        "outside_onsets_per_min": 34.33585553506708
+      }
+    },
+    "joint1_only": {
+      "GMO": {
+        "rmse": {
+          "mean": 0.2669761494628955,
+          "sd": 0.016048673284101207
+        },
+        "mae": {
+          "mean": 0.18207826152684542,
+          "sd": 0.012987365000806897
+        },
+        "raw_rmse": {
+          "mean": 0.7187869477432715,
+          "sd": 0.10507558814535455
+        },
+        "clean_rmse": {
+          "mean": 0.2676435731997969,
+          "sd": 0.005906899638469759
+        },
+        "clean_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_onsets_per_min": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_block_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "outside_alarm_pct": {
+          "mean": 0.16291616770711284,
+          "sd": 0.13416234646569875
+        },
+        "detected": 12,
+        "events": 24,
+        "delay_ms": 41.833333333333336,
+        "outside_onsets_per_min": 0.7630190118903796
+      },
+      "GMO+MLP V2": {
+        "rmse": {
+          "mean": 0.7325525880587891,
+          "sd": 0.15935192813437055
+        },
+        "mae": {
+          "mean": 0.5547708448610423,
+          "sd": 0.12283721886904826
+        },
+        "raw_rmse": {
+          "mean": 1.2475729484416673,
+          "sd": 0.22806820618512894
+        },
+        "clean_rmse": {
+          "mean": 0.03433215403338293,
+          "sd": 0.01618546092191346
+        },
+        "clean_alarm_pct": {
+          "mean": 0.155,
+          "sd": 0.43840620433565947
+        },
+        "clean_onsets_per_min": {
+          "mean": 29.25,
+          "sd": 82.73149339882606
+        },
+        "clean_block_alarm_pct": {
+          "mean": 5.0,
+          "sd": 14.142135623730951
+        },
+        "outside_alarm_pct": {
+          "mean": 0.6621362391157805,
+          "sd": 0.6639099092544174
+        },
+        "detected": 22,
+        "events": 24,
+        "delay_ms": 25.772727272727273,
+        "outside_onsets_per_min": 23.653589368601764
+      },
+      "V3 seed 11": {
+        "rmse": {
+          "mean": 0.46402569773144464,
+          "sd": 0.12054978690067288
+        },
+        "mae": {
+          "mean": 0.332168728195416,
+          "sd": 0.07860394973717702
+        },
+        "raw_rmse": {
+          "mean": 1.0340854573849045,
+          "sd": 0.1502084533230475
+        },
+        "clean_rmse": {
+          "mean": 0.02989273700966048,
+          "sd": 0.012413429312077328
+        },
+        "clean_alarm_pct": {
+          "mean": 0.69,
+          "sd": 1.9516147160748711
+        },
+        "clean_onsets_per_min": {
+          "mean": 79.5,
+          "sd": 224.8599564173221
+        },
+        "clean_block_alarm_pct": {
+          "mean": 3.75,
+          "sd": 10.606601717798213
+        },
+        "outside_alarm_pct": {
+          "mean": 1.5815130388198435,
+          "sd": 2.0868234289108454
+        },
+        "detected": 23,
+        "events": 24,
+        "delay_ms": 15.0,
+        "outside_onsets_per_min": 106.05964265276276
+      },
+      "V3 seed 22": {
+        "rmse": {
+          "mean": 0.48502739162515873,
+          "sd": 0.1706486128181475
+        },
+        "mae": {
+          "mean": 0.3444702956770431,
+          "sd": 0.11876762037683519
+        },
+        "raw_rmse": {
+          "mean": 1.048622749759706,
+          "sd": 0.2077377170856916
+        },
+        "clean_rmse": {
+          "mean": 0.033044141203288344,
+          "sd": 0.006940957271501025
+        },
+        "clean_alarm_pct": {
+          "mean": 0.14250000000000002,
+          "sd": 0.4030508652763321
+        },
+        "clean_onsets_per_min": {
+          "mean": 9.0,
+          "sd": 25.45584412271571
+        },
+        "clean_block_alarm_pct": {
+          "mean": 2.5,
+          "sd": 7.0710678118654755
+        },
+        "outside_alarm_pct": {
+          "mean": 0.932298532584878,
+          "sd": 0.42369339686058194
+        },
+        "detected": 23,
+        "events": 24,
+        "delay_ms": 23.347826086956523,
+        "outside_onsets_per_min": 11.445285178355693
+      },
+      "V3 seed 33": {
+        "rmse": {
+          "mean": 0.4965291078139002,
+          "sd": 0.1529882350609491
+        },
+        "mae": {
+          "mean": 0.35512592604018406,
+          "sd": 0.09800743089199203
+        },
+        "raw_rmse": {
+          "mean": 1.0527274408535647,
+          "sd": 0.16487391392961878
+        },
+        "clean_rmse": {
+          "mean": 0.035088657815986544,
+          "sd": 0.008623804640377389
+        },
+        "clean_alarm_pct": {
+          "mean": 0.565,
+          "sd": 1.5899955076306709
+        },
+        "clean_onsets_per_min": {
+          "mean": 32.25,
+          "sd": 86.47006087988737
+        },
+        "clean_block_alarm_pct": {
+          "mean": 3.75,
+          "sd": 7.44023809142845
+        },
+        "outside_alarm_pct": {
+          "mean": 1.4682924415512353,
+          "sd": 1.8721497630915258
+        },
+        "detected": 22,
+        "events": 24,
+        "delay_ms": 16.636363636363637,
+        "outside_onsets_per_min": 46.54415972531315
+      },
+      "V3 ensemble": {
+        "rmse": {
+          "mean": 0.47505797752976653,
+          "sd": 0.14042203683279084
+        },
+        "mae": {
+          "mean": 0.3423734344091847,
+          "sd": 0.09326703073427649
+        },
+        "raw_rmse": {
+          "mean": 1.0417677953108702,
+          "sd": 0.16974764544565027
+        },
+        "clean_rmse": {
+          "mean": 0.019817652531712283,
+          "sd": 0.0032908701310376634
+        },
+        "clean_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_onsets_per_min": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_block_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "outside_alarm_pct": {
+          "mean": 0.8842532890340203,
+          "sd": 0.33474901800165624
+        },
+        "detected": 22,
+        "events": 24,
+        "delay_ms": 12.227272727272727,
+        "outside_onsets_per_min": 19.075475297259487
+      }
+    },
+    "joint2_only": {
+      "GMO": {
+        "rmse": {
+          "mean": 0.26708979906533736,
+          "sd": 0.015983064601666996
+        },
+        "mae": {
+          "mean": 0.18217930420508935,
+          "sd": 0.012918671960308973
+        },
+        "raw_rmse": {
+          "mean": 0.7449255136917073,
+          "sd": 0.08353159415091001
+        },
+        "clean_rmse": {
+          "mean": 0.2676435731997969,
+          "sd": 0.005906899638469759
+        },
+        "clean_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_onsets_per_min": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_block_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "outside_alarm_pct": {
+          "mean": 0.28867328124882397,
+          "sd": 0.07104425330559234
+        },
+        "detected": 15,
+        "events": 24,
+        "delay_ms": 29.733333333333334,
+        "outside_onsets_per_min": 2.2890570356711386
+      },
+      "GMO+MLP V2": {
+        "rmse": {
+          "mean": 0.20711405837984312,
+          "sd": 0.08557217593201621
+        },
+        "mae": {
+          "mean": 0.14786928242222683,
+          "sd": 0.059699543465022126
+        },
+        "raw_rmse": {
+          "mean": 0.7489384429291692,
+          "sd": 0.12258234792523554
+        },
+        "clean_rmse": {
+          "mean": 0.03433215403338293,
+          "sd": 0.01618546092191346
+        },
+        "clean_alarm_pct": {
+          "mean": 0.155,
+          "sd": 0.43840620433565947
+        },
+        "clean_onsets_per_min": {
+          "mean": 29.25,
+          "sd": 82.73149339882606
+        },
+        "clean_block_alarm_pct": {
+          "mean": 5.0,
+          "sd": 14.142135623730951
+        },
+        "outside_alarm_pct": {
+          "mean": 1.8259695659636939,
+          "sd": 0.4368231418716007
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 8.041666666666666,
+        "outside_onsets_per_min": 23.653589368601764
+      },
+      "V3 seed 11": {
+        "rmse": {
+          "mean": 0.1921838365526587,
+          "sd": 0.05917471744071483
+        },
+        "mae": {
+          "mean": 0.14121542422974398,
+          "sd": 0.03929368419795625
+        },
+        "raw_rmse": {
+          "mean": 0.75735770173943,
+          "sd": 0.09424038403082471
+        },
+        "clean_rmse": {
+          "mean": 0.02989273700966048,
+          "sd": 0.012413429312077328
+        },
+        "clean_alarm_pct": {
+          "mean": 0.69,
+          "sd": 1.9516147160748711
+        },
+        "clean_onsets_per_min": {
+          "mean": 79.5,
+          "sd": 224.8599564173221
+        },
+        "clean_block_alarm_pct": {
+          "mean": 3.75,
+          "sd": 10.606601717798213
+        },
+        "outside_alarm_pct": {
+          "mean": 2.4511021600122427,
+          "sd": 2.0864903866235966
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 4.916666666666667,
+        "outside_onsets_per_min": 112.92681375977618
+      },
+      "V3 seed 22": {
+        "rmse": {
+          "mean": 0.2730582999166911,
+          "sd": 0.05691572643611941
+        },
+        "mae": {
+          "mean": 0.2117469232933984,
+          "sd": 0.048903099751845445
+        },
+        "raw_rmse": {
+          "mean": 0.7728947372611648,
+          "sd": 0.13646757188893796
+        },
+        "clean_rmse": {
+          "mean": 0.033044141203288344,
+          "sd": 0.006940957271501025
+        },
+        "clean_alarm_pct": {
+          "mean": 0.14250000000000002,
+          "sd": 0.4030508652763321
+        },
+        "clean_onsets_per_min": {
+          "mean": 9.0,
+          "sd": 25.45584412271571
+        },
+        "clean_block_alarm_pct": {
+          "mean": 2.5,
+          "sd": 7.0710678118654755
+        },
+        "outside_alarm_pct": {
+          "mean": 2.3047108538829297,
+          "sd": 1.060968197071294
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 11.125,
+        "outside_onsets_per_min": 24.416608380492146
+      },
+      "V3 seed 33": {
+        "rmse": {
+          "mean": 0.20498574042040335,
+          "sd": 0.05864145370200974
+        },
+        "mae": {
+          "mean": 0.14348836098723838,
+          "sd": 0.04506968150648462
+        },
+        "raw_rmse": {
+          "mean": 0.7429337798388204,
+          "sd": 0.09818176429426033
+        },
+        "clean_rmse": {
+          "mean": 0.035088657815986544,
+          "sd": 0.008623804640377389
+        },
+        "clean_alarm_pct": {
+          "mean": 0.565,
+          "sd": 1.5899955076306709
+        },
+        "clean_onsets_per_min": {
+          "mean": 32.25,
+          "sd": 86.47006087988737
+        },
+        "clean_block_alarm_pct": {
+          "mean": 3.75,
+          "sd": 7.44023809142845
+        },
+        "outside_alarm_pct": {
+          "mean": 2.685216807734272,
+          "sd": 2.104428406971734
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 6.083333333333333,
+        "outside_onsets_per_min": 55.700387867997705
+      },
+      "V3 ensemble": {
+        "rmse": {
+          "mean": 0.18336634198467167,
+          "sd": 0.048463270370915426
+        },
+        "mae": {
+          "mean": 0.13693299927612257,
+          "sd": 0.03074148392200699
+        },
+        "raw_rmse": {
+          "mean": 0.746533288719011,
+          "sd": 0.10343791972446063
+        },
+        "clean_rmse": {
+          "mean": 0.019817652531712283,
+          "sd": 0.0032908701310376634
+        },
+        "clean_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_onsets_per_min": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "clean_block_alarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "outside_alarm_pct": {
+          "mean": 2.023489089181633,
+          "sd": 0.47094533458152216
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 4.125,
+        "outside_onsets_per_min": 27.468684428053663
+      }
+    },
+    "combined_light": {
+      "GMO": {
+        "rmse": {
+          "mean": 1.722492349997118,
+          "sd": 0.16306594356006526
+        },
+        "mae": {
+          "mean": 1.2669559268284343,
+          "sd": 0.1498298653116708
+        },
+        "raw_rmse": {
+          "mean": 1.900637447144337,
+          "sd": 0.24410138563383424
+        },
+        "clean_rmse": {
+          "mean": 1.6884797511776717,
+          "sd": 0.07431907251544585
+        },
+        "clean_alarm_pct": {
+          "mean": 9.0925,
+          "sd": 2.449319147378366
+        },
+        "clean_onsets_per_min": {
+          "mean": 879.0,
+          "sd": 181.8759388782836
+        },
+        "clean_block_alarm_pct": {
+          "mean": 98.75,
+          "sd": 3.5355339059327378
+        },
+        "outside_alarm_pct": {
+          "mean": 9.667827736394177,
+          "sd": 2.279347858791386
+        },
+        "detected": 23,
+        "events": 24,
+        "delay_ms": 16.043478260869566,
+        "outside_onsets_per_min": 871.3677115788134
+      },
+      "GMO+MLP V2": {
+        "rmse": {
+          "mean": 0.2931034600729543,
+          "sd": 0.07133216056650929
+        },
+        "mae": {
+          "mean": 0.21134061159629816,
+          "sd": 0.050214070316432796
+        },
+        "raw_rmse": {
+          "mean": 1.0880638081160419,
+          "sd": 0.10848499896123087
+        },
+        "clean_rmse": {
+          "mean": 0.048230518679287813,
+          "sd": 0.03498272715875222
+        },
+        "clean_alarm_pct": {
+          "mean": 2.22125,
+          "sd": 6.282643750842475
+        },
+        "clean_onsets_per_min": {
+          "mean": 138.0,
+          "sd": 390.32294321497426
+        },
+        "clean_block_alarm_pct": {
+          "mean": 7.5,
+          "sd": 21.213203435596427
+        },
+        "outside_alarm_pct": {
+          "mean": 3.1053713134047594,
+          "sd": 4.159164447115986
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 8.833333333333334,
+        "outside_onsets_per_min": 91.56228142684554
+      },
+      "V3 seed 11": {
+        "rmse": {
+          "mean": 0.3472416463336733,
+          "sd": 0.1485012154609722
+        },
+        "mae": {
+          "mean": 0.25445914020407046,
+          "sd": 0.10266718602166848
+        },
+        "raw_rmse": {
+          "mean": 1.1185104682654647,
+          "sd": 0.15033857332118153
+        },
+        "clean_rmse": {
+          "mean": 0.038402417844784514,
+          "sd": 0.013839122486143713
+        },
+        "clean_alarm_pct": {
+          "mean": 1.02,
+          "sd": 1.3496242863425785
+        },
+        "clean_onsets_per_min": {
+          "mean": 330.0,
+          "sd": 298.4359227707013
+        },
+        "clean_block_alarm_pct": {
+          "mean": 36.25,
+          "sd": 15.979898086569353
+        },
+        "outside_alarm_pct": {
+          "mean": 3.0143923507993744,
+          "sd": 1.411306807308314
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 3.8333333333333335,
+        "outside_onsets_per_min": 495.9623577287467
+      },
+      "V3 seed 22": {
+        "rmse": {
+          "mean": 0.37972173924634617,
+          "sd": 0.1894685177934941
+        },
+        "mae": {
+          "mean": 0.2707644265193663,
+          "sd": 0.1290451967962024
+        },
+        "raw_rmse": {
+          "mean": 1.1289095528384436,
+          "sd": 0.15221134357852378
+        },
+        "clean_rmse": {
+          "mean": 0.043387306881328594,
+          "sd": 0.01328547186599957
+        },
+        "clean_alarm_pct": {
+          "mean": 0.74,
+          "sd": 1.312892118296745
+        },
+        "clean_onsets_per_min": {
+          "mean": 35.25,
+          "sd": 60.46427516665168
+        },
+        "clean_block_alarm_pct": {
+          "mean": 7.5,
+          "sd": 10.350983390135314
+        },
+        "outside_alarm_pct": {
+          "mean": 2.8318450805732414,
+          "sd": 1.4856733584117168
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 11.333333333333334,
+        "outside_onsets_per_min": 62.567558975011124
+      },
+      "V3 seed 33": {
+        "rmse": {
+          "mean": 0.3020161678922804,
+          "sd": 0.09318464946124395
+        },
+        "mae": {
+          "mean": 0.22306858730137247,
+          "sd": 0.06932967385713906
+        },
+        "raw_rmse": {
+          "mean": 1.118317485482049,
+          "sd": 0.11946931862290766
+        },
+        "clean_rmse": {
+          "mean": 0.0467937167974751,
+          "sd": 0.00952789855255944
+        },
+        "clean_alarm_pct": {
+          "mean": 0.7737499999999999,
+          "sd": 0.8452039060825162
+        },
+        "clean_onsets_per_min": {
+          "mean": 149.25,
+          "sd": 167.92153780007752
+        },
+        "clean_block_alarm_pct": {
+          "mean": 17.5,
+          "sd": 11.649647450214351
+        },
+        "outside_alarm_pct": {
+          "mean": 2.6123268349097106,
+          "sd": 0.9197684199306256
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 6.333333333333333,
+        "outside_onsets_per_min": 180.83550581801995
+      },
+      "V3 ensemble": {
+        "rmse": {
+          "mean": 0.3172840983205516,
+          "sd": 0.13923139815676752
+        },
+        "mae": {
+          "mean": 0.23068676873320706,
+          "sd": 0.09726806166849276
+        },
+        "raw_rmse": {
+          "mean": 1.112907326774459,
+          "sd": 0.1401983699795842
+        },
+        "clean_rmse": {
+          "mean": 0.032446727254650067,
+          "sd": 0.011202510970138604
+        },
+        "clean_alarm_pct": {
+          "mean": 2.185,
+          "sd": 2.795424833544984
+        },
+        "clean_onsets_per_min": {
+          "mean": 579.75,
+          "sd": 754.5900968643269
+        },
+        "clean_block_alarm_pct": {
+          "mean": 32.5,
+          "sd": 15.811388300841896
+        },
+        "outside_alarm_pct": {
+          "mean": 4.782544086476453,
+          "sd": 2.9397705212414897
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 3.7083333333333335,
+        "outside_onsets_per_min": 790.4876963184332
+      }
+    },
+    "combined_heavy": {
+      "GMO": {
+        "rmse": {
+          "mean": 1.670880480869446,
+          "sd": 0.15550902555385665
+        },
+        "mae": {
+          "mean": 1.2167303400663583,
+          "sd": 0.13670071667989087
+        },
+        "raw_rmse": {
+          "mean": 1.9984632355716263,
+          "sd": 0.1326646290589198
+        },
+        "clean_rmse": {
+          "mean": 1.678062503703316,
+          "sd": 0.07662497406402434
+        },
+        "clean_alarm_pct": {
+          "mean": 8.22125,
+          "sd": 2.2537678768802127
+        },
+        "clean_onsets_per_min": {
+          "mean": 818.25,
+          "sd": 194.31472997617624
+        },
+        "clean_block_alarm_pct": {
+          "mean": 98.75,
+          "sd": 3.5355339059327378
+        },
+        "outside_alarm_pct": {
+          "mean": 8.798788198573696,
+          "sd": 2.2179638564846385
+        },
+        "detected": 19,
+        "events": 24,
+        "delay_ms": 21.842105263157894,
+        "outside_onsets_per_min": 819.4824187702676
+      },
+      "GMO+MLP V2": {
+        "rmse": {
+          "mean": 0.4099316155083429,
+          "sd": 0.22462386427285322
+        },
+        "mae": {
+          "mean": 0.28428093158782797,
+          "sd": 0.15791170344551317
+        },
+        "raw_rmse": {
+          "mean": 1.194141304948157,
+          "sd": 0.2147501934891352
+        },
+        "clean_rmse": {
+          "mean": 0.04604149581375177,
+          "sd": 0.01553703462924226
+        },
+        "clean_alarm_pct": {
+          "mean": 0.35125,
+          "sd": 0.8980683636084092
+        },
+        "clean_onsets_per_min": {
+          "mean": 39.0,
+          "sd": 86.88909186839442
+        },
+        "clean_block_alarm_pct": {
+          "mean": 7.5,
+          "sd": 7.0710678118654755
+        },
+        "outside_alarm_pct": {
+          "mean": 2.13080907683678,
+          "sd": 1.0115792935082237
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 8.916666666666666,
+        "outside_onsets_per_min": 50.35925478476505
+      },
+      "V3 seed 11": {
+        "rmse": {
+          "mean": 0.36832782411227344,
+          "sd": 0.1531827466988531
+        },
+        "mae": {
+          "mean": 0.2751912928205782,
+          "sd": 0.13339064921425436
+        },
+        "raw_rmse": {
+          "mean": 1.1707258160742062,
+          "sd": 0.17335514033560934
+        },
+        "clean_rmse": {
+          "mean": 0.04067516270668195,
+          "sd": 0.006892183221720534
+        },
+        "clean_alarm_pct": {
+          "mean": 1.4425,
+          "sd": 0.6077534744567782
+        },
+        "clean_onsets_per_min": {
+          "mean": 537.0,
+          "sd": 341.72169127188033
+        },
+        "clean_block_alarm_pct": {
+          "mean": 38.75,
+          "sd": 21.00170061141308
+        },
+        "outside_alarm_pct": {
+          "mean": 3.784749729514295,
+          "sd": 1.1103781403013737
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 4.791666666666667,
+        "outside_onsets_per_min": 759.9669358428181
+      },
+      "V3 seed 22": {
+        "rmse": {
+          "mean": 0.4770263185134457,
+          "sd": 0.19078365793944393
+        },
+        "mae": {
+          "mean": 0.3449031896134973,
+          "sd": 0.15476510569116123
+        },
+        "raw_rmse": {
+          "mean": 1.2431801052712221,
+          "sd": 0.21330520981004786
+        },
+        "clean_rmse": {
+          "mean": 0.04651540445995703,
+          "sd": 0.00652048288765643
+        },
+        "clean_alarm_pct": {
+          "mean": 0.10124999999999999,
+          "sd": 0.16287045684925708
+        },
+        "clean_onsets_per_min": {
+          "mean": 15.75,
+          "sd": 13.19902593808671
+        },
+        "clean_block_alarm_pct": {
+          "mean": 11.25,
+          "sd": 8.345229603962801
+        },
+        "outside_alarm_pct": {
+          "mean": 1.98005918776814,
+          "sd": 0.30350569745930606
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 11.291666666666666,
+        "outside_onsets_per_min": 33.5728365231767
+      },
+      "V3 seed 33": {
+        "rmse": {
+          "mean": 0.4476379596400242,
+          "sd": 0.16349966393432888
+        },
+        "mae": {
+          "mean": 0.3125072148341863,
+          "sd": 0.11593956095815754
+        },
+        "raw_rmse": {
+          "mean": 1.1967608941113932,
+          "sd": 0.1967009301215538
+        },
+        "clean_rmse": {
+          "mean": 0.053332529962707584,
+          "sd": 0.009497391012423135
+        },
+        "clean_alarm_pct": {
+          "mean": 0.535,
+          "sd": 0.7240363053249272
+        },
+        "clean_onsets_per_min": {
+          "mean": 135.0,
+          "sd": 185.2380707552928
+        },
+        "clean_block_alarm_pct": {
+          "mean": 33.75,
+          "sd": 19.226098333849674
+        },
+        "outside_alarm_pct": {
+          "mean": 2.5992779371836843,
+          "sd": 0.9664772080219703
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 6.75,
+        "outside_onsets_per_min": 183.88758186558147
+      },
+      "V3 ensemble": {
+        "rmse": {
+          "mean": 0.4018542337128614,
+          "sd": 0.1681588115981274
+        },
+        "mae": {
+          "mean": 0.2878077482746402,
+          "sd": 0.13502270675242803
+        },
+        "raw_rmse": {
+          "mean": 1.1934966909022975,
+          "sd": 0.189545507829351
+        },
+        "clean_rmse": {
+          "mean": 0.03495831060532462,
+          "sd": 0.005350553561346056
+        },
+        "clean_alarm_pct": {
+          "mean": 2.14625,
+          "sd": 1.6338293100216172
+        },
+        "clean_onsets_per_min": {
+          "mean": 768.75,
+          "sd": 598.9056090665946
+        },
+        "clean_block_alarm_pct": {
+          "mean": 67.5,
+          "sd": 20.52872551885702
+        },
+        "outside_alarm_pct": {
+          "mean": 4.810795990027736,
+          "sd": 2.1015433483181454
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 3.875,
+        "outside_onsets_per_min": 1029.312647040122
+      }
+    },
+    "asymmetric_friction": {
+      "GMO": {
+        "rmse": {
+          "mean": 0.7901169314089137,
+          "sd": 0.10533716705967648
+        },
+        "mae": {
+          "mean": 0.6584120638335157,
+          "sd": 0.10238563325108815
+        },
+        "raw_rmse": {
+          "mean": 1.1938619135261381,
+          "sd": 0.1546386400340925
+        },
+        "clean_rmse": {
+          "mean": 0.7672047748626405,
+          "sd": 0.057997528143832563
+        },
+        "clean_alarm_pct": {
+          "mean": 0.185,
+          "sd": 0.3849675310984031
+        },
+        "clean_onsets_per_min": {
+          "mean": 21.0,
+          "sd": 30.59411708155671
+        },
+        "clean_block_alarm_pct": {
+          "mean": 16.25,
+          "sd": 18.468119248354135
+        },
+        "outside_alarm_pct": {
+          "mean": 0.8573340149937358,
+          "sd": 0.3971073536760494
+        },
+        "detected": 23,
+        "events": 24,
+        "delay_ms": 22.82608695652174,
+        "outside_onsets_per_min": 22.127551344821008
+      },
+      "GMO+MLP V2": {
+        "rmse": {
+          "mean": 0.35497604830613627,
+          "sd": 0.08474289022703295
+        },
+        "mae": {
+          "mean": 0.2700038839047224,
+          "sd": 0.05427762125003267
+        },
+        "raw_rmse": {
+          "mean": 1.1074112405729863,
+          "sd": 0.13323165560389474
+        },
+        "clean_rmse": {
+          "mean": 0.1357620358312886,
+          "sd": 0.005892687147846471
+        },
+        "clean_alarm_pct": {
+          "mean": 24.103749999999998,
+          "sd": 9.828462948425427
+        },
+        "clean_onsets_per_min": {
+          "mean": 566.25,
+          "sd": 147.5260267594453
+        },
+        "clean_block_alarm_pct": {
+          "mean": 77.5,
+          "sd": 10.350983390135314
+        },
+        "outside_alarm_pct": {
+          "mean": 27.060065110483826,
+          "sd": 9.73775432637436
+        },
+        "detected": 22,
+        "events": 24,
+        "delay_ms": 7.5,
+        "outside_onsets_per_min": 572.2642589177847
+      },
+      "V3 seed 11": {
+        "rmse": {
+          "mean": 0.31163794060174715,
+          "sd": 0.12763251843442858
+        },
+        "mae": {
+          "mean": 0.22541118223696205,
+          "sd": 0.07806802719616295
+        },
+        "raw_rmse": {
+          "mean": 1.0839256672983633,
+          "sd": 0.12480981995318496
+        },
+        "clean_rmse": {
+          "mean": 0.0586428655649545,
+          "sd": 0.011084505561782379
+        },
+        "clean_alarm_pct": {
+          "mean": 3.5862499999999997,
+          "sd": 2.8315615959093265
+        },
+        "clean_onsets_per_min": {
+          "mean": 620.25,
+          "sd": 547.8283751061354
+        },
+        "clean_block_alarm_pct": {
+          "mean": 33.75,
+          "sd": 21.339098923270935
+        },
+        "outside_alarm_pct": {
+          "mean": 6.555090818948029,
+          "sd": 3.8648424367048495
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 4.166666666666667,
+        "outside_onsets_per_min": 721.0529662364087
+      },
+      "V3 seed 22": {
+        "rmse": {
+          "mean": 0.29464543470644555,
+          "sd": 0.13804133341913016
+        },
+        "mae": {
+          "mean": 0.20331499443165002,
+          "sd": 0.07019645789779246
+        },
+        "raw_rmse": {
+          "mean": 1.1077779318282994,
+          "sd": 0.14634262196959014
+        },
+        "clean_rmse": {
+          "mean": 0.05200702315112163,
+          "sd": 0.00850497377612372
+        },
+        "clean_alarm_pct": {
+          "mean": 1.2225,
+          "sd": 1.5779077467148883
+        },
+        "clean_onsets_per_min": {
+          "mean": 23.25,
+          "sd": 42.23657859520076
+        },
+        "clean_block_alarm_pct": {
+          "mean": 8.75,
+          "sd": 8.345229603962801
+        },
+        "outside_alarm_pct": {
+          "mean": 4.844862637134612,
+          "sd": 3.0281752361417813
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 11.416666666666666,
+        "outside_onsets_per_min": 51.885292808545806
+      },
+      "V3 seed 33": {
+        "rmse": {
+          "mean": 0.2933902523626397,
+          "sd": 0.052955580718688666
+        },
+        "mae": {
+          "mean": 0.20469067618600065,
+          "sd": 0.02231992994977006
+        },
+        "raw_rmse": {
+          "mean": 1.0969151771949788,
+          "sd": 0.10943093134903076
+        },
+        "clean_rmse": {
+          "mean": 0.07187044462956732,
+          "sd": 0.0168630496363715
+        },
+        "clean_alarm_pct": {
+          "mean": 4.88875,
+          "sd": 4.720773052613916
+        },
+        "clean_onsets_per_min": {
+          "mean": 247.5,
+          "sd": 221.70443645280793
+        },
+        "clean_block_alarm_pct": {
+          "mean": 31.25,
+          "sd": 17.268882005337975
+        },
+        "outside_alarm_pct": {
+          "mean": 8.09135205137364,
+          "sd": 5.339427745184203
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 6.0,
+        "outside_onsets_per_min": 343.3585553506708
+      },
+      "V3 ensemble": {
+        "rmse": {
+          "mean": 0.2774183993391096,
+          "sd": 0.1042850037553275
+        },
+        "mae": {
+          "mean": 0.19332764119505086,
+          "sd": 0.05519350167839423
+        },
+        "raw_rmse": {
+          "mean": 1.0900274883710352,
+          "sd": 0.12297165350684827
+        },
+        "clean_rmse": {
+          "mean": 0.049921191349941316,
+          "sd": 0.011698551896205495
+        },
+        "clean_alarm_pct": {
+          "mean": 4.397499999999999,
+          "sd": 4.344318950406052
+        },
+        "clean_onsets_per_min": {
+          "mean": 573.0,
+          "sd": 629.7183043688208
+        },
+        "clean_block_alarm_pct": {
+          "mean": 32.5,
+          "sd": 15.811388300841896
+        },
+        "outside_alarm_pct": {
+          "mean": 8.614386107970564,
+          "sd": 5.893143672029152
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 3.625,
+        "outside_onsets_per_min": 710.3707000699434
+      }
+    },
+    "unseen_mass25": {
+      "GMO": {
+        "rmse": {
+          "mean": 2.4827460867981737,
+          "sd": 0.283324982713598
+        },
+        "mae": {
+          "mean": 2.0010958680975537,
+          "sd": 0.26663515063433724
+        },
+        "raw_rmse": {
+          "mean": 2.7448337547018533,
+          "sd": 0.1980650410657257
+        },
+        "clean_rmse": {
+          "mean": 2.4590376535314262,
+          "sd": 0.14554421893647293
+        },
+        "clean_alarm_pct": {
+          "mean": 97.905,
+          "sd": 3.0051574715098397
+        },
+        "clean_onsets_per_min": {
+          "mean": 32.25,
+          "sd": 33.31987823678661
+        },
+        "clean_block_alarm_pct": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "outside_alarm_pct": {
+          "mean": 97.88167443022354,
+          "sd": 3.008918227323949
+        },
+        "detected": 0,
+        "events": 24,
+        "delay_ms": null,
+        "outside_onsets_per_min": 33.5728365231767
+      },
+      "GMO+MLP V2": {
+        "rmse": {
+          "mean": 0.5347939768188674,
+          "sd": 0.31470544254462723
+        },
+        "mae": {
+          "mean": 0.357448333250364,
+          "sd": 0.2086716573957999
+        },
+        "raw_rmse": {
+          "mean": 1.2775176500757603,
+          "sd": 0.28181598455812135
+        },
+        "clean_rmse": {
+          "mean": 0.0534885422032072,
+          "sd": 0.028047482173601812
+        },
+        "clean_alarm_pct": {
+          "mean": 2.13875,
+          "sd": 4.844523970422688
+        },
+        "clean_onsets_per_min": {
+          "mean": 27.75,
+          "sd": 43.37790747768796
+        },
+        "clean_block_alarm_pct": {
+          "mean": 10.0,
+          "sd": 14.142135623730951
+        },
+        "outside_alarm_pct": {
+          "mean": 4.0470707471126595,
+          "sd": 5.018771659428825
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 9.166666666666666,
+        "outside_onsets_per_min": 27.468684428053663
+      },
+      "V3 seed 11": {
+        "rmse": {
+          "mean": 0.48174839939062647,
+          "sd": 0.20366689498518406
+        },
+        "mae": {
+          "mean": 0.36328959243401293,
+          "sd": 0.16895985683973574
+        },
+        "raw_rmse": {
+          "mean": 1.2363405296969443,
+          "sd": 0.2148127616725481
+        },
+        "clean_rmse": {
+          "mean": 0.05708442544822177,
+          "sd": 0.015048779058931124
+        },
+        "clean_alarm_pct": {
+          "mean": 4.72625,
+          "sd": 3.518091761574326
+        },
+        "clean_onsets_per_min": {
+          "mean": 469.5,
+          "sd": 586.0528986362921
+        },
+        "clean_block_alarm_pct": {
+          "mean": 23.75,
+          "sd": 18.468119248354135
+        },
+        "outside_alarm_pct": {
+          "mean": 7.57737877218135,
+          "sd": 5.239295988352625
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 5.333333333333333,
+        "outside_onsets_per_min": 534.1133083232656
+      },
+      "V3 seed 22": {
+        "rmse": {
+          "mean": 0.5565211072105805,
+          "sd": 0.251887808337736
+        },
+        "mae": {
+          "mean": 0.41008029910304267,
+          "sd": 0.19437309254593763
+        },
+        "raw_rmse": {
+          "mean": 1.274557573571567,
+          "sd": 0.2626573219310181
+        },
+        "clean_rmse": {
+          "mean": 0.07514627262107726,
+          "sd": 0.024404988419890326
+        },
+        "clean_alarm_pct": {
+          "mean": 8.438749999999999,
+          "sd": 8.600665152848853
+        },
+        "clean_onsets_per_min": {
+          "mean": 92.25,
+          "sd": 65.87813424368188
+        },
+        "clean_block_alarm_pct": {
+          "mean": 30.0,
+          "sd": 11.952286093343936
+        },
+        "outside_alarm_pct": {
+          "mean": 10.398031055247213,
+          "sd": 8.562785987555039
+        },
+        "detected": 23,
+        "events": 24,
+        "delay_ms": 11.0,
+        "outside_onsets_per_min": 103.00756660520123
+      },
+      "V3 seed 33": {
+        "rmse": {
+          "mean": 0.563858884798595,
+          "sd": 0.18740436638175295
+        },
+        "mae": {
+          "mean": 0.4039621636287764,
+          "sd": 0.13080023522557663
+        },
+        "raw_rmse": {
+          "mean": 1.259719589184065,
+          "sd": 0.2126095613130883
+        },
+        "clean_rmse": {
+          "mean": 0.07874248776999818,
+          "sd": 0.019922076724491724
+        },
+        "clean_alarm_pct": {
+          "mean": 5.37,
+          "sd": 4.580474086504896
+        },
+        "clean_onsets_per_min": {
+          "mean": 276.0,
+          "sd": 203.84868337638514
+        },
+        "clean_block_alarm_pct": {
+          "mean": 41.25,
+          "sd": 15.52647508520297
+        },
+        "outside_alarm_pct": {
+          "mean": 8.324827721022107,
+          "sd": 5.5923167644642975
+        },
+        "detected": 23,
+        "events": 24,
+        "delay_ms": 6.260869565217392,
+        "outside_onsets_per_min": 286.13212945889234
+      },
+      "V3 ensemble": {
+        "rmse": {
+          "mean": 0.4991704325922021,
+          "sd": 0.21640089270718463
+        },
+        "mae": {
+          "mean": 0.35592443805850643,
+          "sd": 0.16492925307358378
+        },
+        "raw_rmse": {
+          "mean": 1.2435040214734319,
+          "sd": 0.22209395183848532
+        },
+        "clean_rmse": {
+          "mean": 0.05949197326131102,
+          "sd": 0.018907631447173348
+        },
+        "clean_alarm_pct": {
+          "mean": 8.38125,
+          "sd": 9.835716892312135
+        },
+        "clean_onsets_per_min": {
+          "mean": 874.5,
+          "sd": 822.3018215438208
+        },
+        "clean_block_alarm_pct": {
+          "mean": 36.25,
+          "sd": 21.339098923270935
+        },
+        "outside_alarm_pct": {
+          "mean": 11.858853300736726,
+          "sd": 10.663242418867943
+        },
+        "detected": 24,
+        "events": 24,
+        "delay_ms": 3.9583333333333335,
+        "outside_onsets_per_min": 950.7216888154129
+      }
+    }
+  },
+  "timing": {
+    "GMO": {
+      "median_us": 14.8,
+      "p95_us": 25.6,
+      "p99_us": 42.9,
+      "max_us": 228.8,
+      "over_1ms_pct": 0.0,
+      "max_batch_stream_difference": 2.220446049250313e-15,
+      "samples": 10000
+    },
+    "GMO+MLP V2": {
+      "median_us": 45.5,
+      "p95_us": 88.2,
+      "p99_us": 150.10100000000003,
+      "max_us": 39648.7,
+      "over_1ms_pct": 0.02,
+      "max_batch_stream_difference": 3.552713678800501e-15,
+      "samples": 10000
+    },
+    "V3 seed 11": {
+      "median_us": 43.5,
+      "p95_us": 75.0,
+      "p99_us": 124.42000000000044,
+      "max_us": 397.8,
+      "over_1ms_pct": 0.0,
+      "max_batch_stream_difference": 4.884981308350689e-15,
+      "samples": 10000
+    },
+    "V3 ensemble": {
+      "median_us": 71.3,
+      "p95_us": 144.20999999999984,
+      "p99_us": 215.10900000000018,
+      "max_us": 954.1,
+      "over_1ms_pct": 0.0,
+      "max_batch_stream_difference": 2.4424906541753444e-15,
+      "samples": 10000
+    }
+  },
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.14.0"
+  }
+}
